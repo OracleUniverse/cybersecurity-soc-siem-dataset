@@ -20,10 +20,18 @@ This dataset models a realistic enterprise Security Operations Center (SOC) & SI
 | `--locale es` | `es/` | Spanish (`es_ES`, `es_MX`, `es_CO`, `es_CL`) — Spain & LatAm |
 | `--locale multi` | `multi/` | Mixed UTF-8 Stress Edition (EN + DE + AR + ES combined) |
 
-| Pack Size | Total Rows | Format |
-| :--- | :--- | :--- |
-| **Free 100K Sample (`sample`)** | **100,025 rows** | Parquet (ZSTD) + `ground_truth.json` + `csv_preview_1000/` |
-| **Full Commercial Pack (`full`)** | **25,000,200 rows** | Parquet (ZSTD) + `ground_truth.json` + `sha256sums.txt` |
+| Pack Size | Total Rows | Format | Availability |
+| :--- | :--- | :--- | :--- |
+| **Free 100K Sample (`sample`)** | **100,025 rows** | Parquet (ZSTD) + `ground_truth.json` + `csv_preview_1000/` | GitHub / Hugging Face / Kaggle |
+| **Full Commercial Pack (`full`)** | **25,000,200 rows** | Parquet (ZSTD) + `ground_truth.json` + `sha256sums.txt` | **Polar.sh ($49 / $99)** — links below |
+
+### Full Commercial Pack — Instant Download (Polar.sh)
+* **All-5 Languages Bundle (~125M total rows, $99):** https://buy.polar.sh/polar_cl_ds7f41CZFyP7PNt4Avk2wtzXXNFhWVaXNG7ag31PheO
+* **English (`en`, 25M rows, $49):** https://buy.polar.sh/polar_cl_VFJeF1aAC3SBiJDcmQXlREnEnGHEUHjgokw2X2KUsOu
+* **Arabic (`ar` MENA/GCC, 25M rows, $49):** https://buy.polar.sh/polar_cl_EnaydiEQM1i7PSApYjwsniJrcq2Gcuz7VOjyy4fWPVS
+* **German (`de` DACH, 25M rows, $49):** https://buy.polar.sh/polar_cl_3fhtmVjZO93T1gIKt0e6PO0sCuJS64wR0vHnj39h71x
+* **Spanish (`es`, 25M rows, $49):** https://buy.polar.sh/polar_cl_pQV91WY2KhEpSE62sUyoKO9vpBlLSBcz7RLUI1PoJgU
+* **Multi UTF-8 (`multi`, 25M rows, $49):** https://buy.polar.sh/polar_cl_4nfdlFpQVo1SgoXIYwRSZhkpO8wgcw3y4cftR1qJmfi
 
 ---
 
