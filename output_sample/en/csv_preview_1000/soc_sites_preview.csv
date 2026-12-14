@@ -1,0 +1,26 @@
+﻿site_id,region_code,locale_code,site_name,soc_tier,employee_count
+1,US-VA,en_US,North America SOC Hub — Ashburn #001,3,3174
+2,US-CA,en_US,Pacific Cyber Operations — San Jose #002,1,966
+3,US-TX,en_US,Central Defense Center — Austin #003,2,3686
+4,US-NY,en_US,Atlantic Security Operations — New York #004,3,1129
+5,UK-LON,en_GB,Thames Security Operations — London #005,2,565
+6,UK-MAN,en_GB,Northern Cyber Hub — Manchester #006,1,4233
+7,AP-SYD,en_AU,Southern Cross Cyber Center — Sydney #007,1,2695
+8,AP-MEL,en_AU,Victoria SOC Operations — Melbourne #008,2,3877
+9,CA-TOR,en_CA,Great Lakes Security Center — Toronto #009,3,1275
+10,IE-DUB,en_IE,Emerald Cyber Operations — Dublin #010,1,2594
+11,US-VA,en_US,North America SOC Hub — Ashburn #011,2,173
+12,US-CA,en_US,Pacific Cyber Operations — San Jose #012,3,2485
+13,US-TX,en_US,Central Defense Center — Austin #013,3,3193
+14,US-NY,en_US,Atlantic Security Operations — New York #014,1,3752
+15,UK-LON,en_GB,Thames Security Operations — London #015,2,3010
+16,UK-MAN,en_GB,Northern Cyber Hub — Manchester #016,1,2125
+17,AP-SYD,en_AU,Southern Cross Cyber Center — Sydney #017,3,3968
+18,AP-MEL,en_AU,Victoria SOC Operations — Melbourne #018,2,4394
+19,CA-TOR,en_CA,Great Lakes Security Center — Toronto #019,2,1395
+20,IE-DUB,en_IE,Emerald Cyber Operations — Dublin #020,1,1916
+21,US-VA,en_US,North America SOC Hub — Ashburn #021,2,1919
+22,US-CA,en_US,Pacific Cyber Operations — San Jose #022,3,1988
+23,US-TX,en_US,Central Defense Center — Austin #023,3,1425
+24,US-NY,en_US,Atlantic Security Operations — New York #024,1,3908
+25,UK-LON,en_GB,Thames Security Operations — London #025,3,3771

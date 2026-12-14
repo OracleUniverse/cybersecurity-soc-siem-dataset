@@ -1,0 +1,47 @@
+COMMERCIAL & SAMPLE DATASET LICENSE AGREEMENT
+Cybersecurity SOC / SIEM Multi-Stage Attack Logs (Synthetic Benchmark Edition)
+
+1. DEFINITIONS
+"Dataset" refers to the synthetic 6-table relational dataset (soc_sites, iam_users,
+endpoints, auth_events, network_flows, edr_soc_alerts) along with its schema
+documentation, checksums, and ground_truth.json files.
+"Sample Pack" refers to the free 100,025-row evaluation edition.
+"Full Commercial Pack" refers to the paid 25,000,200-row edition.
+
+2. SAMPLE PACK LICENSE (FREE EVALUATION & BENCHMARKING)
+The Sample Pack is licensed for free evaluation, internal pipeline ingestion
+testing, academic research, portfolio demonstrations, and benchmarking.
+
+3. FULL COMMERCIAL PACK LICENSE (PAID EDITION)
+Upon valid purchase, the Licensor grants the Licensee (individual or single
+organization/company) a non-exclusive, worldwide, perpetual, royalty-free
+license to:
+  a) Store, copy, query, transform, and ingest the Dataset into internal SIEMs,
+     data warehouses, BI dashboards, CI/CD pipelines, and ML/AI training workflows.
+  b) Use the Dataset in commercial software demos and internal QA/performance testing.
+  c) Train and evaluate proprietary or commercial security models on the Dataset
+     and distribute those trained models.
+
+4. RESTRICTIONS
+The Licensee may NOT resell, redistribute, sublicense, or publicly republish
+the raw Full Commercial Pack (or substantial portions of it) as a standalone
+dataset or competing data product.
+
+5. SYNTHETIC DATA & TRADEMARK NOTICE
+All records, hostnames, RFC-5737/RFC-1918 IPs, and user identities are 100%
+algorithmically synthesized. Zero real corporate, customer, or PII data is used.
+MITRE ATT&CK® and ATT&CK® are registered trademarks of The MITRE Corporation.
+This dataset is not affiliated with or endorsed by MITRE.
+
+6. DISCLAIMER OF WARRANTIES ("AS IS") & FILE INTEGRITY GUARANTEE
+THE DATASET IS PROVIDED STRICTLY "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+ANY KIND. If a downloaded archive fails SHA-256 checksum verification within 7 days
+of purchase, the Licensor will provide a fresh replacement download link at no
+cost. Beyond file-integrity replacement, the Licensor assumes no ongoing support,
+custom updates, or post-purchase liability. All digital sales are final once
+verified files are delivered.
+
+7. LICENSOR & CONTACT INFORMATION
+Author / Licensor: Mohammad Taisir
+Email:             oracleapix@gmail.com
+WhatsApp / Phone:  00962777437216

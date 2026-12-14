@@ -1,0 +1,33 @@
+{
+  "dataset": "Cybersecurity_SOC_SIEM_Dataset",
+  "mode": "sample",
+  "locale": "en",
+  "seed": 20261213,
+  "total_rows": 100025,
+  "attack_chains_seeded": 300,
+  "tables": {
+    "soc_sites": {
+      "rows": 25
+    },
+    "iam_users": {
+      "rows": 2500,
+      "privileged_count": 407
+    },
+    "endpoints": {
+      "rows": 2500
+    },
+    "auth_events": {
+      "rows": 35000,
+      "attack_chain_rows": 1200
+    },
+    "network_flows": {
+      "rows": 45000,
+      "attack_chain_rows": 600,
+      "null_bytes_out_count": 440
+    },
+    "edr_soc_alerts": {
+      "rows": 15000,
+      "attack_chain_rows": 600
+    }
+  }
+}

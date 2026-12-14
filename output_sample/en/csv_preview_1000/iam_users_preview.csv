@@ -1,0 +1,1001 @@
+﻿user_id,home_site_id,department,role_title,is_privileged,mfa_enrolled,account_status
+1,13,Finance,Controller,0,1,Active
+2,17,Engineering,DevOps Engineer,0,1,Contractor
+3,18,Engineering,DevOps Engineer,0,1,Active
+4,24,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+5,7,Engineering,Software Engineer,0,1,On Leave
+6,14,IT Infrastructure,Database Admin,1,1,Active
+7,4,Engineering,DevOps Engineer,0,1,Active
+8,21,Clinical Ops,Operations Lead,0,1,Active
+9,23,Finance,Payroll Specialist,0,1,Active
+10,21,Engineering,DevOps Engineer,0,1,Active
+11,19,IT Infrastructure,Database Admin,0,1,Active
+12,10,Clinical Ops,Operations Lead,0,1,Active
+13,5,Engineering,DevOps Engineer,0,1,Active
+14,20,IT Infrastructure,SOC Analyst,0,1,Active
+15,9,IT Infrastructure,Systems Admin,0,0,Active
+16,14,Engineering,Platform Engineer,0,1,Active
+17,2,Finance,Controller,0,1,Active
+18,20,Clinical Ops,Ward Supervisor,0,1,Active
+19,25,Engineering,DevOps Engineer,1,1,Active
+20,24,Engineering,Software Engineer,1,1,Active
+21,13,Finance,Financial Analyst,0,1,Active
+22,18,Executive,Risk Officer,0,1,Active
+23,6,Engineering,Platform Engineer,0,1,Active
+24,12,IT Infrastructure,Systems Admin,0,1,Active
+25,2,HR & Legal,Compliance Counsel,0,1,On Leave
+26,15,IT Infrastructure,Network Engineer,1,1,Active
+27,18,HR & Legal,People Operations,0,1,Active
+28,11,Finance,Payroll Specialist,0,1,Active
+29,12,Engineering,Platform Engineer,1,1,Active
+30,9,IT Infrastructure,Network Engineer,0,1,Contractor
+31,1,Executive,Risk Officer,0,1,On Leave
+32,5,IT Infrastructure,Network Engineer,0,1,Active
+33,10,Clinical Ops,Ward Supervisor,1,1,Active
+34,24,Engineering,DevOps Engineer,0,1,Active
+35,17,Engineering,DevOps Engineer,1,0,Active
+36,18,Engineering,Platform Engineer,0,1,Active
+37,20,Finance,Financial Analyst,0,1,Active
+38,7,IT Infrastructure,Network Engineer,0,0,Active
+39,12,HR & Legal,People Operations,0,1,Active
+40,8,Clinical Ops,Operations Lead,0,1,Contractor
+41,4,Engineering,Platform Engineer,1,1,Active
+42,25,IT Infrastructure,Database Admin,1,1,Active
+43,19,IT Infrastructure,Systems Admin,0,1,Active
+44,10,Clinical Ops,Ward Supervisor,0,1,Active
+45,6,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+46,21,IT Infrastructure,Network Engineer,0,0,Active
+47,22,Engineering,Platform Engineer,0,1,Active
+48,3,Clinical Ops,Ward Supervisor,0,1,Active
+49,7,Engineering,DevOps Engineer,0,1,Active
+50,9,IT Infrastructure,Systems Admin,0,1,Active
+51,3,Engineering,Software Engineer,0,1,Active
+52,4,Engineering,DevOps Engineer,0,1,Active
+53,12,Executive,Risk Officer,0,1,Active
+54,7,HR & Legal,Compliance Counsel,0,1,Active
+55,7,Engineering,DevOps Engineer,0,1,Active
+56,21,Engineering,Software Engineer,0,0,Contractor
+57,20,IT Infrastructure,Database Admin,0,1,Active
+58,16,IT Infrastructure,Systems Admin,0,1,Active
+59,3,IT Infrastructure,Systems Admin,0,1,Active
+60,23,IT Infrastructure,Database Admin,0,1,Active
+61,20,Engineering,Platform Engineer,1,1,Active
+62,13,Engineering,Platform Engineer,0,0,Active
+63,11,IT Infrastructure,SOC Analyst,0,1,Active
+64,20,IT Infrastructure,Database Admin,0,1,Active
+65,25,HR & Legal,People Operations,0,0,Active
+66,7,IT Infrastructure,Network Engineer,0,1,Contractor
+67,22,Clinical Ops,Operations Lead,0,1,Active
+68,8,Executive,Risk Officer,1,1,Active
+69,5,IT Infrastructure,SOC Analyst,0,1,Active
+70,15,Engineering,DevOps Engineer,0,1,Active
+71,5,Finance,Payroll Specialist,0,1,Active
+72,14,Engineering,Platform Engineer,0,1,Contractor
+73,14,IT Infrastructure,Network Engineer,0,1,Active
+74,13,IT Infrastructure,Database Admin,1,1,Active
+75,18,HR & Legal,People Operations,0,1,Active
+76,21,Engineering,DevOps Engineer,0,1,On Leave
+77,8,Finance,Controller,0,1,Active
+78,4,Engineering,Platform Engineer,1,1,Active
+79,17,Clinical Ops,Operations Lead,0,1,Active
+80,6,Clinical Ops,Ward Supervisor,0,0,Active
+81,8,IT Infrastructure,Database Admin,1,1,Active
+82,23,Finance,Payroll Specialist,0,1,Active
+83,22,Engineering,DevOps Engineer,0,1,Active
+84,21,IT Infrastructure,Network Engineer,1,1,On Leave
+85,1,IT Infrastructure,Database Admin,0,0,Active
+86,11,Engineering,Software Engineer,1,1,Active
+87,21,Finance,Controller,0,1,Active
+88,11,Finance,Financial Analyst,0,0,Active
+89,5,IT Infrastructure,Network Engineer,1,1,Active
+90,11,Executive,IT Director,1,1,Active
+91,3,Clinical Ops,Ward Supervisor,0,1,Active
+92,13,Engineering,Platform Engineer,0,1,On Leave
+93,11,Clinical Ops,Operations Lead,0,1,Contractor
+94,7,IT Infrastructure,Network Engineer,1,1,Active
+95,1,Engineering,Software Engineer,0,1,Active
+96,13,Finance,Payroll Specialist,0,1,Active
+97,8,Engineering,Software Engineer,1,1,Contractor
+98,16,Engineering,Software Engineer,1,1,Active
+99,23,Engineering,DevOps Engineer,0,1,Contractor
+100,19,Clinical Ops,Operations Lead,0,0,Active
+101,16,Engineering,Software Engineer,0,1,Active
+102,8,Finance,Payroll Specialist,0,1,Active
+103,18,Clinical Ops,Operations Lead,0,1,Active
+104,20,HR & Legal,Compliance Counsel,0,0,Contractor
+105,1,Finance,Controller,0,1,Active
+106,21,Finance,Controller,0,0,On Leave
+107,17,HR & Legal,Compliance Counsel,0,1,Active
+108,20,Executive,VP Operations,0,1,Active
+109,3,IT Infrastructure,Systems Admin,0,1,Active
+110,20,HR & Legal,HR Specialist,0,1,Active
+111,16,Clinical Ops,Operations Lead,0,1,Active
+112,4,HR & Legal,People Operations,0,1,Active
+113,18,IT Infrastructure,Network Engineer,1,1,Active
+114,5,IT Infrastructure,Database Admin,1,1,Active
+115,25,HR & Legal,Compliance Counsel,0,1,Active
+116,6,HR & Legal,HR Specialist,0,1,Active
+117,3,HR & Legal,People Operations,0,1,Active
+118,16,Clinical Ops,Clinical Systems Coordinator,0,1,On Leave
+119,25,Engineering,DevOps Engineer,0,1,Active
+120,8,IT Infrastructure,Systems Admin,0,0,Active
+121,1,Engineering,Software Engineer,0,1,Active
+122,4,Clinical Ops,Ward Supervisor,0,1,Active
+123,11,IT Infrastructure,SOC Analyst,0,1,Active
+124,18,Finance,Payroll Specialist,0,1,Contractor
+125,3,Engineering,Platform Engineer,1,1,Active
+126,2,Finance,Controller,0,1,Active
+127,18,HR & Legal,People Operations,0,1,Active
+128,23,Clinical Ops,Ward Supervisor,0,1,Active
+129,7,Clinical Ops,Operations Lead,0,1,Active
+130,15,Executive,IT Director,0,0,Active
+131,22,Clinical Ops,Ward Supervisor,0,1,On Leave
+132,2,Finance,Financial Analyst,0,1,Active
+133,9,IT Infrastructure,SOC Analyst,0,0,Active
+134,6,Finance,Controller,1,1,Active
+135,2,IT Infrastructure,Network Engineer,1,1,Contractor
+136,9,Engineering,DevOps Engineer,1,1,Active
+137,6,IT Infrastructure,Database Admin,0,0,Active
+138,25,IT Infrastructure,Network Engineer,0,1,Active
+139,16,Engineering,Software Engineer,0,1,Active
+140,7,Finance,Financial Analyst,0,0,Active
+141,9,Engineering,DevOps Engineer,0,1,Active
+142,10,Finance,Payroll Specialist,0,1,Active
+143,3,HR & Legal,People Operations,0,1,Active
+144,12,Finance,Financial Analyst,0,0,Active
+145,12,Engineering,Platform Engineer,0,1,Active
+146,10,Finance,Controller,0,1,Active
+147,2,Finance,Financial Analyst,0,1,Active
+148,13,HR & Legal,People Operations,0,1,Active
+149,8,IT Infrastructure,Database Admin,1,1,Contractor
+150,20,IT Infrastructure,Database Admin,0,1,Active
+151,5,IT Infrastructure,Network Engineer,0,1,Active
+152,16,IT Infrastructure,Database Admin,0,1,Active
+153,22,Engineering,DevOps Engineer,1,1,Active
+154,11,Engineering,Software Engineer,1,1,Active
+155,16,HR & Legal,People Operations,0,1,Active
+156,1,IT Infrastructure,Database Admin,0,1,Contractor
+157,6,HR & Legal,HR Specialist,0,1,Active
+158,3,Engineering,Platform Engineer,0,0,Active
+159,14,Engineering,Software Engineer,1,1,Active
+160,2,Clinical Ops,Clinical Systems Coordinator,0,0,Contractor
+161,2,IT Infrastructure,Database Admin,1,1,Active
+162,8,IT Infrastructure,SOC Analyst,0,1,Active
+163,21,Clinical Ops,Ward Supervisor,0,1,Active
+164,18,IT Infrastructure,Network Engineer,0,1,Active
+165,23,HR & Legal,People Operations,0,1,Active
+166,5,Finance,Financial Analyst,0,1,Active
+167,18,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+168,25,HR & Legal,HR Specialist,0,1,Active
+169,5,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+170,24,HR & Legal,People Operations,0,1,Active
+171,6,Finance,Payroll Specialist,0,1,Active
+172,7,IT Infrastructure,SOC Analyst,0,1,Contractor
+173,4,Finance,Financial Analyst,0,1,Active
+174,12,Finance,Payroll Specialist,0,0,Active
+175,1,Executive,Risk Officer,0,1,Active
+176,8,Clinical Ops,Ward Supervisor,0,0,Active
+177,1,HR & Legal,Compliance Counsel,0,1,Active
+178,6,Engineering,DevOps Engineer,0,0,Active
+179,25,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+180,6,Engineering,DevOps Engineer,0,1,Active
+181,3,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+182,18,Executive,IT Director,0,1,Active
+183,20,Executive,VP Operations,1,1,Active
+184,21,IT Infrastructure,SOC Analyst,0,1,Contractor
+185,24,Engineering,Software Engineer,1,0,Active
+186,24,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+187,2,Clinical Ops,Operations Lead,0,1,Active
+188,18,HR & Legal,HR Specialist,0,1,Active
+189,23,HR & Legal,Compliance Counsel,0,1,Active
+190,5,Clinical Ops,Operations Lead,0,1,Active
+191,13,HR & Legal,HR Specialist,0,1,Active
+192,15,Engineering,Platform Engineer,0,1,Active
+193,17,Engineering,DevOps Engineer,0,0,Active
+194,7,Clinical Ops,Ward Supervisor,0,1,Active
+195,10,IT Infrastructure,Systems Admin,0,1,Active
+196,25,Engineering,Platform Engineer,0,1,Active
+197,6,Executive,VP Operations,0,1,Active
+198,18,Engineering,Software Engineer,0,1,Active
+199,22,IT Infrastructure,Network Engineer,0,1,Active
+200,2,HR & Legal,People Operations,0,1,Active
+201,15,IT Infrastructure,Network Engineer,0,1,Active
+202,17,Engineering,Software Engineer,0,1,Active
+203,15,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+204,2,Clinical Ops,Ward Supervisor,0,0,Active
+205,8,IT Infrastructure,SOC Analyst,1,1,Contractor
+206,10,Engineering,Platform Engineer,1,1,Active
+207,8,Finance,Payroll Specialist,0,0,Active
+208,3,HR & Legal,People Operations,0,1,Active
+209,12,HR & Legal,HR Specialist,0,1,Active
+210,12,Clinical Ops,Operations Lead,0,1,Active
+211,24,Clinical Ops,Operations Lead,0,0,Active
+212,7,IT Infrastructure,Systems Admin,0,0,Active
+213,20,IT Infrastructure,SOC Analyst,0,1,Active
+214,5,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+215,6,IT Infrastructure,SOC Analyst,0,1,Active
+216,25,Engineering,Software Engineer,1,0,Active
+217,11,IT Infrastructure,Network Engineer,0,1,Active
+218,1,IT Infrastructure,Database Admin,1,1,Active
+219,8,Engineering,Software Engineer,0,1,Active
+220,19,HR & Legal,People Operations,0,1,Active
+221,1,Clinical Ops,Operations Lead,0,1,Active
+222,7,Engineering,DevOps Engineer,1,1,Active
+223,14,Engineering,DevOps Engineer,1,1,Contractor
+224,17,Clinical Ops,Operations Lead,0,1,On Leave
+225,3,Finance,Controller,0,1,Contractor
+226,11,Executive,Risk Officer,1,0,Contractor
+227,5,IT Infrastructure,Network Engineer,0,0,Active
+228,25,HR & Legal,HR Specialist,0,1,Active
+229,7,IT Infrastructure,Database Admin,0,1,Active
+230,16,IT Infrastructure,Systems Admin,0,0,Active
+231,8,Clinical Ops,Ward Supervisor,0,0,Active
+232,25,Executive,Risk Officer,0,1,Contractor
+233,8,Engineering,DevOps Engineer,0,1,Active
+234,10,IT Infrastructure,SOC Analyst,0,1,Active
+235,13,Engineering,DevOps Engineer,0,0,Active
+236,22,Finance,Financial Analyst,0,1,Active
+237,17,Clinical Ops,Ward Supervisor,0,1,Active
+238,7,Engineering,Software Engineer,1,1,Active
+239,20,IT Infrastructure,Database Admin,1,1,Active
+240,19,Engineering,Platform Engineer,1,0,Active
+241,1,HR & Legal,People Operations,0,1,On Leave
+242,9,Finance,Controller,0,1,Contractor
+243,7,Clinical Ops,Operations Lead,0,1,Contractor
+244,21,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+245,23,Engineering,DevOps Engineer,1,1,Contractor
+246,5,Executive,Risk Officer,0,1,Active
+247,18,Clinical Ops,Ward Supervisor,0,1,Active
+248,22,IT Infrastructure,SOC Analyst,0,1,Active
+249,9,Engineering,DevOps Engineer,0,1,Active
+250,3,Engineering,Software Engineer,0,1,Active
+251,1,Engineering,DevOps Engineer,0,1,Active
+252,18,Engineering,Software Engineer,0,1,Active
+253,16,IT Infrastructure,Database Admin,0,1,Active
+254,14,Finance,Financial Analyst,1,1,Active
+255,10,Clinical Ops,Operations Lead,0,1,Active
+256,18,HR & Legal,HR Specialist,0,1,Active
+257,25,Finance,Payroll Specialist,0,1,Active
+258,13,HR & Legal,People Operations,0,1,Active
+259,7,Engineering,Software Engineer,0,1,Active
+260,13,Engineering,Platform Engineer,0,1,Active
+261,19,Clinical Ops,Ward Supervisor,0,1,Contractor
+262,7,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+263,2,Engineering,DevOps Engineer,0,1,Active
+264,6,Executive,Risk Officer,0,1,Active
+265,20,HR & Legal,HR Specialist,0,1,Contractor
+266,16,Engineering,DevOps Engineer,0,1,Active
+267,7,HR & Legal,HR Specialist,0,1,Active
+268,19,Engineering,DevOps Engineer,0,1,Active
+269,16,IT Infrastructure,Database Admin,0,1,On Leave
+270,24,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+271,18,HR & Legal,HR Specialist,0,1,Active
+272,2,IT Infrastructure,Network Engineer,0,1,Active
+273,22,Clinical Ops,Operations Lead,0,1,Active
+274,18,IT Infrastructure,Network Engineer,0,0,Active
+275,8,IT Infrastructure,SOC Analyst,0,1,Active
+276,17,IT Infrastructure,Network Engineer,0,1,Active
+277,9,Finance,Payroll Specialist,0,1,Active
+278,19,HR & Legal,Compliance Counsel,0,1,Active
+279,25,Engineering,DevOps Engineer,0,1,Active
+280,2,Executive,Risk Officer,0,1,Active
+281,12,IT Infrastructure,Database Admin,0,1,Active
+282,23,Clinical Ops,Operations Lead,0,1,Contractor
+283,6,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+284,9,IT Infrastructure,Network Engineer,0,0,Active
+285,7,IT Infrastructure,Network Engineer,1,0,Contractor
+286,4,IT Infrastructure,Systems Admin,0,1,Active
+287,16,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+288,12,Engineering,Software Engineer,1,1,Active
+289,6,IT Infrastructure,Database Admin,1,1,Active
+290,6,Engineering,Software Engineer,0,1,Active
+291,25,HR & Legal,Compliance Counsel,0,1,Active
+292,18,Engineering,DevOps Engineer,0,1,Active
+293,1,HR & Legal,People Operations,0,1,Active
+294,15,Clinical Ops,Ward Supervisor,0,1,Active
+295,16,IT Infrastructure,Network Engineer,0,0,Active
+296,11,IT Infrastructure,Database Admin,1,1,Active
+297,3,HR & Legal,HR Specialist,0,1,Active
+298,13,Engineering,Software Engineer,1,1,Active
+299,9,IT Infrastructure,Network Engineer,0,1,Active
+300,21,Executive,VP Operations,1,1,Active
+301,23,HR & Legal,People Operations,0,1,Active
+302,5,Clinical Ops,Operations Lead,0,1,Active
+303,25,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+304,17,Clinical Ops,Ward Supervisor,0,1,Active
+305,13,HR & Legal,HR Specialist,0,1,Active
+306,8,Executive,IT Director,1,1,Active
+307,3,IT Infrastructure,Database Admin,0,1,Active
+308,11,Finance,Controller,0,1,Active
+309,15,HR & Legal,People Operations,0,1,On Leave
+310,17,HR & Legal,HR Specialist,0,1,Active
+311,25,Clinical Ops,Ward Supervisor,0,1,Active
+312,19,HR & Legal,Compliance Counsel,0,1,Active
+313,3,Engineering,DevOps Engineer,1,1,Active
+314,15,HR & Legal,People Operations,0,0,Active
+315,18,Clinical Ops,Ward Supervisor,0,1,Active
+316,4,HR & Legal,Compliance Counsel,0,1,Active
+317,8,Clinical Ops,Clinical Systems Coordinator,0,0,Active
+318,19,HR & Legal,People Operations,0,0,Active
+319,3,IT Infrastructure,SOC Analyst,1,1,Active
+320,1,Clinical Ops,Operations Lead,0,1,Active
+321,11,Clinical Ops,Ward Supervisor,0,1,Active
+322,11,Clinical Ops,Operations Lead,0,1,Active
+323,12,IT Infrastructure,Database Admin,1,1,Active
+324,21,Engineering,Platform Engineer,0,0,Active
+325,24,IT Infrastructure,Systems Admin,0,0,Active
+326,5,Engineering,DevOps Engineer,0,1,Active
+327,15,IT Infrastructure,Database Admin,0,1,Active
+328,3,Finance,Financial Analyst,0,0,Active
+329,9,HR & Legal,People Operations,0,1,Active
+330,4,HR & Legal,Compliance Counsel,0,1,Active
+331,16,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+332,18,HR & Legal,HR Specialist,0,1,Active
+333,21,Clinical Ops,Clinical Systems Coordinator,0,1,On Leave
+334,13,Finance,Payroll Specialist,0,1,Active
+335,8,Engineering,DevOps Engineer,1,1,Active
+336,15,Executive,VP Operations,0,1,Active
+337,13,Engineering,Software Engineer,0,1,Active
+338,17,Finance,Payroll Specialist,0,1,Active
+339,15,Clinical Ops,Ward Supervisor,0,1,Active
+340,18,Executive,VP Operations,0,1,Active
+341,15,Engineering,DevOps Engineer,0,1,Active
+342,2,Clinical Ops,Operations Lead,1,1,Active
+343,14,Executive,VP Operations,0,1,Active
+344,20,IT Infrastructure,SOC Analyst,0,0,Contractor
+345,1,IT Infrastructure,Network Engineer,0,1,Active
+346,9,HR & Legal,HR Specialist,0,1,Active
+347,15,IT Infrastructure,SOC Analyst,1,1,Active
+348,2,IT Infrastructure,SOC Analyst,1,1,Active
+349,23,Engineering,DevOps Engineer,0,1,Active
+350,4,Engineering,DevOps Engineer,0,0,On Leave
+351,18,HR & Legal,HR Specialist,0,1,Active
+352,19,Engineering,Platform Engineer,1,1,Active
+353,8,IT Infrastructure,Network Engineer,0,0,Active
+354,6,IT Infrastructure,Systems Admin,1,1,Active
+355,7,IT Infrastructure,Network Engineer,0,1,Active
+356,7,Finance,Payroll Specialist,0,1,Active
+357,15,Clinical Ops,Ward Supervisor,0,0,Contractor
+358,16,HR & Legal,HR Specialist,0,1,Active
+359,12,Engineering,Software Engineer,1,1,Active
+360,17,Clinical Ops,Operations Lead,0,0,Active
+361,3,IT Infrastructure,Database Admin,1,1,Active
+362,5,Engineering,DevOps Engineer,0,1,Active
+363,24,Clinical Ops,Clinical Systems Coordinator,1,0,Active
+364,22,Engineering,Software Engineer,0,1,Active
+365,25,IT Infrastructure,Network Engineer,0,0,Active
+366,20,IT Infrastructure,SOC Analyst,0,1,Active
+367,13,IT Infrastructure,Systems Admin,1,1,Active
+368,14,HR & Legal,People Operations,0,1,Active
+369,16,Engineering,Platform Engineer,1,1,Active
+370,15,IT Infrastructure,Database Admin,0,1,Active
+371,1,Finance,Controller,0,1,Active
+372,25,Clinical Ops,Ward Supervisor,0,1,Active
+373,12,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+374,21,Engineering,Software Engineer,1,1,Active
+375,23,HR & Legal,People Operations,0,1,Active
+376,10,IT Infrastructure,Network Engineer,0,1,Active
+377,9,Finance,Financial Analyst,0,1,On Leave
+378,10,Clinical Ops,Operations Lead,0,1,Active
+379,12,HR & Legal,Compliance Counsel,0,1,On Leave
+380,20,Clinical Ops,Ward Supervisor,0,1,Active
+381,20,Finance,Payroll Specialist,0,1,Active
+382,7,IT Infrastructure,Database Admin,1,1,Active
+383,12,Engineering,DevOps Engineer,0,1,Active
+384,15,HR & Legal,Compliance Counsel,0,0,Active
+385,6,IT Infrastructure,SOC Analyst,1,1,Active
+386,25,Finance,Financial Analyst,0,1,Active
+387,25,IT Infrastructure,Database Admin,1,1,Active
+388,3,IT Infrastructure,Database Admin,0,1,Active
+389,15,Engineering,Platform Engineer,0,1,Active
+390,8,Engineering,Software Engineer,0,1,Active
+391,5,Clinical Ops,Ward Supervisor,0,1,Active
+392,14,Engineering,Software Engineer,0,1,Active
+393,17,Finance,Controller,0,1,Active
+394,9,Engineering,DevOps Engineer,1,1,Active
+395,11,Engineering,Platform Engineer,1,1,Active
+396,5,Clinical Ops,Operations Lead,0,1,Active
+397,11,Clinical Ops,Operations Lead,0,0,Contractor
+398,9,IT Infrastructure,Database Admin,0,1,Active
+399,25,Engineering,DevOps Engineer,1,1,Active
+400,15,Engineering,DevOps Engineer,1,1,Active
+401,20,Finance,Financial Analyst,0,1,Active
+402,21,Finance,Controller,0,1,Active
+403,17,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+404,11,HR & Legal,HR Specialist,0,1,Active
+405,3,IT Infrastructure,Network Engineer,1,1,Active
+406,3,Finance,Payroll Specialist,0,0,Active
+407,19,Clinical Ops,Operations Lead,0,0,Active
+408,22,HR & Legal,People Operations,0,1,Active
+409,23,Executive,Risk Officer,0,0,Active
+410,6,IT Infrastructure,Database Admin,0,1,Active
+411,5,IT Infrastructure,Network Engineer,0,1,Active
+412,1,Clinical Ops,Ward Supervisor,0,1,Active
+413,9,IT Infrastructure,Database Admin,0,1,Active
+414,8,HR & Legal,People Operations,0,1,Active
+415,4,Clinical Ops,Ward Supervisor,0,1,Active
+416,5,Engineering,Software Engineer,1,1,On Leave
+417,12,HR & Legal,Compliance Counsel,0,0,Active
+418,1,Clinical Ops,Ward Supervisor,0,0,Active
+419,2,IT Infrastructure,Systems Admin,1,1,Contractor
+420,12,Engineering,DevOps Engineer,1,1,Active
+421,23,Clinical Ops,Operations Lead,0,0,Active
+422,5,HR & Legal,Compliance Counsel,0,1,Active
+423,22,Finance,Financial Analyst,0,0,Contractor
+424,11,HR & Legal,HR Specialist,0,1,Contractor
+425,17,Engineering,Software Engineer,0,1,Active
+426,23,IT Infrastructure,Systems Admin,0,1,Active
+427,13,Clinical Ops,Operations Lead,0,0,Active
+428,13,Executive,IT Director,0,1,On Leave
+429,2,Executive,VP Operations,0,1,Active
+430,23,Engineering,Software Engineer,0,1,Active
+431,21,HR & Legal,People Operations,0,1,On Leave
+432,17,IT Infrastructure,Systems Admin,1,1,Active
+433,20,IT Infrastructure,Systems Admin,0,1,Active
+434,10,Executive,VP Operations,0,1,Contractor
+435,8,Engineering,Platform Engineer,0,0,Active
+436,12,HR & Legal,HR Specialist,0,0,Active
+437,15,HR & Legal,HR Specialist,0,1,Contractor
+438,2,HR & Legal,Compliance Counsel,0,1,Active
+439,15,Clinical Ops,Ward Supervisor,0,1,Active
+440,10,Finance,Payroll Specialist,0,1,Active
+441,13,HR & Legal,People Operations,0,1,Contractor
+442,8,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+443,9,Engineering,Platform Engineer,0,1,Active
+444,20,IT Infrastructure,Database Admin,0,0,Active
+445,2,Executive,IT Director,0,1,Active
+446,10,Executive,IT Director,1,1,Contractor
+447,19,Engineering,Platform Engineer,0,1,Active
+448,15,Executive,IT Director,0,1,Active
+449,20,Engineering,Software Engineer,1,1,Active
+450,9,HR & Legal,Compliance Counsel,0,1,Active
+451,3,Engineering,Platform Engineer,0,1,Active
+452,4,IT Infrastructure,Database Admin,0,1,Contractor
+453,21,IT Infrastructure,Network Engineer,0,1,Active
+454,10,Engineering,Platform Engineer,0,1,Active
+455,2,Clinical Ops,Clinical Systems Coordinator,0,0,Active
+456,16,IT Infrastructure,Network Engineer,0,1,Active
+457,1,IT Infrastructure,Systems Admin,1,1,Active
+458,8,HR & Legal,Compliance Counsel,0,0,Active
+459,15,Engineering,Software Engineer,0,0,Active
+460,5,Engineering,Platform Engineer,0,1,On Leave
+461,19,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+462,11,Engineering,Software Engineer,1,1,Active
+463,20,Engineering,Platform Engineer,0,1,Contractor
+464,11,IT Infrastructure,Database Admin,0,1,Active
+465,13,HR & Legal,HR Specialist,0,0,Active
+466,4,Engineering,DevOps Engineer,0,1,Active
+467,4,HR & Legal,People Operations,0,1,Active
+468,24,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+469,18,Clinical Ops,Operations Lead,0,1,Active
+470,4,Clinical Ops,Operations Lead,0,1,Contractor
+471,10,Engineering,Software Engineer,0,1,On Leave
+472,22,Clinical Ops,Ward Supervisor,0,1,Active
+473,11,Engineering,DevOps Engineer,0,1,Active
+474,13,Engineering,Software Engineer,0,1,Active
+475,23,Engineering,DevOps Engineer,0,1,Active
+476,9,Finance,Financial Analyst,0,1,Active
+477,23,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+478,2,Finance,Payroll Specialist,0,0,Active
+479,24,HR & Legal,HR Specialist,0,1,Active
+480,18,Finance,Financial Analyst,0,1,Active
+481,16,Finance,Payroll Specialist,0,1,Active
+482,8,HR & Legal,HR Specialist,0,1,Active
+483,15,IT Infrastructure,SOC Analyst,0,0,Active
+484,11,HR & Legal,People Operations,0,1,Active
+485,6,Finance,Payroll Specialist,0,1,Active
+486,21,Finance,Controller,0,1,Active
+487,1,Engineering,Platform Engineer,1,1,Active
+488,3,Engineering,Platform Engineer,0,0,Active
+489,2,Clinical Ops,Clinical Systems Coordinator,0,1,On Leave
+490,18,HR & Legal,Compliance Counsel,0,1,Active
+491,8,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+492,4,Executive,Risk Officer,0,1,Active
+493,19,Finance,Payroll Specialist,0,0,Active
+494,4,HR & Legal,Compliance Counsel,0,1,Active
+495,12,IT Infrastructure,SOC Analyst,1,1,Active
+496,10,Engineering,DevOps Engineer,1,1,Active
+497,20,Finance,Payroll Specialist,0,1,Active
+498,24,HR & Legal,HR Specialist,0,1,Active
+499,21,Engineering,Software Engineer,0,0,Active
+500,9,Finance,Controller,0,1,Active
+501,10,Engineering,DevOps Engineer,0,1,Active
+502,11,Finance,Controller,0,1,Active
+503,4,Engineering,Software Engineer,1,1,Active
+504,2,Executive,IT Director,0,1,Active
+505,23,HR & Legal,People Operations,0,0,Active
+506,13,HR & Legal,Compliance Counsel,1,1,Active
+507,3,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+508,20,Finance,Financial Analyst,0,1,Active
+509,21,HR & Legal,HR Specialist,0,1,Active
+510,19,Engineering,DevOps Engineer,0,0,Active
+511,13,Finance,Controller,0,0,Active
+512,4,HR & Legal,People Operations,0,0,Active
+513,17,Clinical Ops,Ward Supervisor,1,1,Active
+514,6,HR & Legal,People Operations,0,1,Active
+515,12,IT Infrastructure,Network Engineer,0,1,Contractor
+516,9,IT Infrastructure,Network Engineer,0,1,Active
+517,5,Finance,Controller,0,0,Active
+518,9,HR & Legal,HR Specialist,0,1,Active
+519,20,Finance,Payroll Specialist,0,1,Active
+520,12,Finance,Controller,0,1,Active
+521,8,HR & Legal,People Operations,0,0,Active
+522,10,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+523,19,Finance,Financial Analyst,1,1,Active
+524,17,Engineering,Platform Engineer,1,1,Active
+525,9,Clinical Ops,Operations Lead,0,1,On Leave
+526,5,Engineering,Platform Engineer,1,1,Active
+527,15,Clinical Ops,Operations Lead,0,1,Active
+528,1,Engineering,DevOps Engineer,0,1,Active
+529,12,HR & Legal,People Operations,0,1,Active
+530,17,IT Infrastructure,Network Engineer,0,1,Contractor
+531,18,Clinical Ops,Clinical Systems Coordinator,0,1,Contractor
+532,25,Engineering,DevOps Engineer,1,1,Active
+533,15,IT Infrastructure,Network Engineer,0,1,Active
+534,8,Clinical Ops,Ward Supervisor,0,1,Active
+535,24,Clinical Ops,Ward Supervisor,0,1,Contractor
+536,11,Engineering,Software Engineer,1,1,Active
+537,5,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+538,20,Engineering,Platform Engineer,0,0,Active
+539,20,HR & Legal,People Operations,0,1,Contractor
+540,4,Engineering,DevOps Engineer,1,1,On Leave
+541,21,IT Infrastructure,SOC Analyst,0,1,Active
+542,15,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+543,12,Engineering,Software Engineer,0,0,Active
+544,19,Clinical Ops,Operations Lead,0,1,Active
+545,5,Engineering,Platform Engineer,0,1,Active
+546,17,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+547,14,HR & Legal,Compliance Counsel,0,1,Active
+548,5,IT Infrastructure,Database Admin,0,1,Active
+549,6,Engineering,Platform Engineer,0,1,Active
+550,1,IT Infrastructure,Network Engineer,0,1,Active
+551,9,Engineering,Platform Engineer,0,1,Active
+552,4,Engineering,Platform Engineer,0,0,Active
+553,7,Engineering,Platform Engineer,0,0,Active
+554,8,Clinical Ops,Ward Supervisor,0,1,Active
+555,7,HR & Legal,People Operations,0,1,Active
+556,2,Engineering,Software Engineer,0,0,Active
+557,8,IT Infrastructure,Database Admin,0,1,Active
+558,9,HR & Legal,People Operations,0,1,Active
+559,10,Engineering,Software Engineer,0,1,Active
+560,10,Finance,Controller,0,0,Active
+561,22,IT Infrastructure,Database Admin,0,1,Active
+562,25,HR & Legal,Compliance Counsel,0,1,On Leave
+563,21,Clinical Ops,Operations Lead,0,1,Active
+564,13,Finance,Controller,0,0,Active
+565,12,IT Infrastructure,SOC Analyst,0,1,Contractor
+566,16,Engineering,DevOps Engineer,0,1,Active
+567,11,Finance,Payroll Specialist,0,1,Active
+568,10,IT Infrastructure,Database Admin,1,1,On Leave
+569,4,Executive,IT Director,0,1,Active
+570,4,HR & Legal,Compliance Counsel,0,1,Active
+571,16,HR & Legal,People Operations,0,1,Active
+572,5,HR & Legal,Compliance Counsel,0,0,Active
+573,1,Clinical Ops,Ward Supervisor,0,1,On Leave
+574,8,IT Infrastructure,SOC Analyst,0,1,Active
+575,17,Executive,IT Director,0,1,Contractor
+576,19,Clinical Ops,Ward Supervisor,0,1,Active
+577,16,Engineering,Software Engineer,0,1,Active
+578,23,IT Infrastructure,Database Admin,1,1,Contractor
+579,17,Engineering,DevOps Engineer,1,1,Active
+580,14,Executive,IT Director,1,1,On Leave
+581,1,Clinical Ops,Ward Supervisor,0,1,Active
+582,8,IT Infrastructure,Network Engineer,0,0,Active
+583,3,HR & Legal,HR Specialist,0,1,On Leave
+584,22,Clinical Ops,Operations Lead,0,1,Active
+585,12,IT Infrastructure,Database Admin,1,1,Active
+586,19,Clinical Ops,Operations Lead,0,1,Active
+587,19,HR & Legal,Compliance Counsel,0,1,Active
+588,21,Finance,Controller,0,0,Contractor
+589,12,HR & Legal,People Operations,0,1,On Leave
+590,16,Engineering,Software Engineer,0,1,Active
+591,22,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+592,21,Clinical Ops,Clinical Systems Coordinator,0,0,Active
+593,11,HR & Legal,Compliance Counsel,0,1,Active
+594,11,IT Infrastructure,Systems Admin,1,1,On Leave
+595,8,HR & Legal,People Operations,0,1,Active
+596,21,Engineering,Software Engineer,1,1,Active
+597,8,Engineering,Platform Engineer,0,1,Active
+598,9,Finance,Payroll Specialist,0,1,Active
+599,18,Engineering,Software Engineer,0,1,Active
+600,9,IT Infrastructure,Network Engineer,1,1,Active
+601,18,Finance,Controller,0,1,Active
+602,7,IT Infrastructure,Database Admin,0,1,Active
+603,8,Engineering,Software Engineer,1,1,Contractor
+604,25,HR & Legal,People Operations,0,1,On Leave
+605,22,Clinical Ops,Ward Supervisor,0,1,Active
+606,7,Engineering,Platform Engineer,0,1,Active
+607,22,HR & Legal,Compliance Counsel,0,1,Active
+608,7,Engineering,DevOps Engineer,0,1,Active
+609,17,Clinical Ops,Operations Lead,0,0,Active
+610,22,Finance,Controller,0,1,Active
+611,19,Finance,Payroll Specialist,0,1,Active
+612,4,Engineering,Software Engineer,1,1,Active
+613,3,IT Infrastructure,Network Engineer,0,1,Active
+614,21,IT Infrastructure,Database Admin,0,1,Active
+615,11,Clinical Ops,Operations Lead,0,1,Active
+616,15,Engineering,DevOps Engineer,0,1,Active
+617,22,Engineering,Platform Engineer,0,1,Active
+618,24,Executive,VP Operations,0,1,Contractor
+619,5,Engineering,Software Engineer,1,1,Active
+620,21,Engineering,Platform Engineer,1,1,Active
+621,10,Clinical Ops,Operations Lead,0,1,Active
+622,20,IT Infrastructure,Database Admin,0,0,Active
+623,22,Finance,Controller,0,1,Active
+624,8,HR & Legal,Compliance Counsel,0,1,Active
+625,11,Clinical Ops,Ward Supervisor,0,1,Active
+626,10,Clinical Ops,Operations Lead,0,1,Contractor
+627,24,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+628,12,Finance,Payroll Specialist,0,1,Active
+629,18,IT Infrastructure,Network Engineer,0,1,Active
+630,23,HR & Legal,Compliance Counsel,0,1,Active
+631,12,HR & Legal,People Operations,0,1,Contractor
+632,11,HR & Legal,People Operations,0,1,Active
+633,6,Engineering,Software Engineer,0,1,Active
+634,2,IT Infrastructure,Network Engineer,0,1,Active
+635,19,Engineering,Platform Engineer,0,1,Active
+636,7,IT Infrastructure,Database Admin,1,1,Active
+637,4,HR & Legal,HR Specialist,0,1,Active
+638,15,Engineering,Software Engineer,0,1,Active
+639,16,Executive,VP Operations,0,1,Active
+640,21,HR & Legal,People Operations,0,1,Contractor
+641,25,Finance,Payroll Specialist,0,1,Contractor
+642,14,Finance,Controller,0,1,Active
+643,8,Engineering,Software Engineer,0,1,Active
+644,13,Engineering,DevOps Engineer,1,1,Active
+645,1,Engineering,Software Engineer,1,1,Active
+646,13,IT Infrastructure,Systems Admin,0,1,Active
+647,16,Clinical Ops,Ward Supervisor,0,0,Active
+648,16,Clinical Ops,Ward Supervisor,0,1,Active
+649,15,IT Infrastructure,Systems Admin,0,1,On Leave
+650,12,Finance,Controller,0,1,Active
+651,16,Clinical Ops,Operations Lead,0,1,Active
+652,19,Clinical Ops,Clinical Systems Coordinator,0,1,Contractor
+653,13,Engineering,Platform Engineer,0,1,Active
+654,21,Clinical Ops,Clinical Systems Coordinator,0,1,Contractor
+655,14,Engineering,DevOps Engineer,0,1,Active
+656,24,Engineering,Software Engineer,0,1,Active
+657,6,IT Infrastructure,SOC Analyst,1,1,Active
+658,10,Clinical Ops,Operations Lead,0,1,Active
+659,12,Executive,VP Operations,0,1,Active
+660,23,IT Infrastructure,Database Admin,0,1,Active
+661,25,HR & Legal,People Operations,0,1,Active
+662,3,Clinical Ops,Clinical Systems Coordinator,0,0,Active
+663,18,IT Infrastructure,Network Engineer,0,1,Contractor
+664,16,Clinical Ops,Operations Lead,0,1,Active
+665,13,Engineering,Platform Engineer,0,1,Active
+666,16,Finance,Controller,0,0,Active
+667,17,Finance,Financial Analyst,0,1,Active
+668,22,HR & Legal,Compliance Counsel,0,1,Contractor
+669,14,IT Infrastructure,Systems Admin,0,1,Active
+670,5,Engineering,Platform Engineer,0,0,Active
+671,17,Executive,VP Operations,1,1,Active
+672,12,Engineering,Software Engineer,0,1,Active
+673,17,IT Infrastructure,Network Engineer,0,1,Active
+674,24,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+675,20,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+676,22,Clinical Ops,Operations Lead,0,0,Active
+677,10,Executive,IT Director,1,1,Active
+678,7,Clinical Ops,Operations Lead,0,1,Contractor
+679,17,Engineering,DevOps Engineer,0,0,Active
+680,4,Engineering,Software Engineer,0,1,Active
+681,5,IT Infrastructure,Database Admin,0,0,Active
+682,22,Clinical Ops,Operations Lead,0,1,Active
+683,3,HR & Legal,Compliance Counsel,0,0,Active
+684,20,HR & Legal,HR Specialist,0,1,On Leave
+685,14,Engineering,Platform Engineer,1,1,Active
+686,1,IT Infrastructure,Database Admin,0,1,Active
+687,3,Engineering,Software Engineer,1,1,Active
+688,8,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+689,13,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+690,13,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+691,6,HR & Legal,Compliance Counsel,0,1,Active
+692,5,Finance,Financial Analyst,0,1,Active
+693,21,Clinical Ops,Operations Lead,0,0,Active
+694,13,Engineering,DevOps Engineer,0,1,Active
+695,8,Clinical Ops,Ward Supervisor,0,1,Contractor
+696,5,IT Infrastructure,SOC Analyst,1,1,Active
+697,13,IT Infrastructure,Network Engineer,0,1,Contractor
+698,19,IT Infrastructure,Systems Admin,0,1,Active
+699,23,Engineering,DevOps Engineer,0,0,Active
+700,2,HR & Legal,Compliance Counsel,0,0,Active
+701,15,Finance,Payroll Specialist,0,1,Active
+702,25,Clinical Ops,Operations Lead,0,1,Active
+703,15,Clinical Ops,Operations Lead,0,1,Active
+704,16,Engineering,DevOps Engineer,0,1,Active
+705,3,IT Infrastructure,Database Admin,0,0,Active
+706,6,Executive,Risk Officer,1,1,Active
+707,11,IT Infrastructure,Systems Admin,1,1,Active
+708,6,Finance,Payroll Specialist,0,1,On Leave
+709,24,Engineering,Software Engineer,1,1,Active
+710,6,IT Infrastructure,Systems Admin,0,1,Active
+711,10,Engineering,DevOps Engineer,0,1,Active
+712,16,Finance,Controller,0,1,Active
+713,14,Engineering,DevOps Engineer,0,1,Active
+714,1,IT Infrastructure,Network Engineer,1,1,Active
+715,24,IT Infrastructure,Network Engineer,1,1,Active
+716,25,Engineering,DevOps Engineer,0,1,Active
+717,10,IT Infrastructure,Database Admin,0,1,Active
+718,4,Clinical Ops,Ward Supervisor,0,1,Active
+719,1,IT Infrastructure,Database Admin,0,1,Active
+720,23,Finance,Controller,0,1,Active
+721,5,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+722,22,Finance,Controller,0,1,Active
+723,6,Finance,Financial Analyst,0,0,Active
+724,3,Engineering,Platform Engineer,0,1,Active
+725,12,IT Infrastructure,SOC Analyst,0,1,Active
+726,17,Engineering,DevOps Engineer,0,1,Active
+727,6,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+728,2,Engineering,Software Engineer,0,1,Active
+729,4,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+730,2,Clinical Ops,Operations Lead,0,1,Active
+731,5,Clinical Ops,Ward Supervisor,0,1,Active
+732,7,Finance,Financial Analyst,0,0,Active
+733,15,IT Infrastructure,Database Admin,0,1,Active
+734,14,Finance,Payroll Specialist,0,1,Active
+735,7,Clinical Ops,Clinical Systems Coordinator,0,1,On Leave
+736,6,Finance,Financial Analyst,0,1,Contractor
+737,8,Engineering,Platform Engineer,0,0,Active
+738,1,IT Infrastructure,Systems Admin,0,0,Active
+739,4,Clinical Ops,Ward Supervisor,0,0,Active
+740,23,IT Infrastructure,Database Admin,0,0,Contractor
+741,20,HR & Legal,People Operations,0,1,Active
+742,21,HR & Legal,People Operations,0,1,Active
+743,12,Finance,Financial Analyst,0,1,Active
+744,14,Finance,Financial Analyst,0,1,Active
+745,20,Finance,Financial Analyst,0,1,Active
+746,15,Finance,Payroll Specialist,0,1,Active
+747,9,Engineering,DevOps Engineer,1,1,Active
+748,13,Executive,Risk Officer,1,1,Active
+749,12,HR & Legal,HR Specialist,0,1,Active
+750,1,Engineering,Platform Engineer,0,1,Active
+751,18,Finance,Controller,0,1,Active
+752,6,Engineering,Platform Engineer,1,1,Active
+753,10,Clinical Ops,Ward Supervisor,0,1,Active
+754,6,Engineering,Software Engineer,1,1,Active
+755,25,Clinical Ops,Ward Supervisor,0,1,Active
+756,14,Clinical Ops,Ward Supervisor,0,1,Active
+757,15,HR & Legal,HR Specialist,0,1,Contractor
+758,18,Engineering,DevOps Engineer,1,1,Active
+759,10,Executive,VP Operations,1,1,Active
+760,2,Clinical Ops,Ward Supervisor,0,0,Active
+761,7,Engineering,DevOps Engineer,0,1,Active
+762,11,Finance,Controller,0,0,Active
+763,15,HR & Legal,People Operations,0,0,On Leave
+764,4,Clinical Ops,Ward Supervisor,0,1,Active
+765,4,Engineering,Platform Engineer,0,1,Active
+766,21,HR & Legal,HR Specialist,0,1,On Leave
+767,23,IT Infrastructure,Database Admin,0,0,Active
+768,1,IT Infrastructure,Database Admin,1,1,Active
+769,14,Clinical Ops,Ward Supervisor,0,1,Active
+770,19,IT Infrastructure,SOC Analyst,1,1,Active
+771,7,Executive,Risk Officer,1,1,Active
+772,10,Engineering,Platform Engineer,1,1,Active
+773,13,Finance,Financial Analyst,0,1,Active
+774,18,Engineering,Software Engineer,1,0,Active
+775,7,Engineering,Platform Engineer,0,1,Active
+776,24,Engineering,Software Engineer,0,1,Active
+777,25,Engineering,Platform Engineer,0,0,On Leave
+778,24,HR & Legal,People Operations,0,1,Contractor
+779,16,Engineering,Software Engineer,1,1,Active
+780,17,Engineering,Platform Engineer,0,1,Active
+781,24,Clinical Ops,Operations Lead,0,1,Active
+782,21,HR & Legal,HR Specialist,0,1,Active
+783,15,Finance,Financial Analyst,0,1,Contractor
+784,13,Engineering,DevOps Engineer,1,1,Contractor
+785,4,Finance,Controller,0,1,Active
+786,1,IT Infrastructure,Network Engineer,1,1,On Leave
+787,24,IT Infrastructure,Systems Admin,0,0,Active
+788,1,Finance,Payroll Specialist,0,1,Active
+789,18,Clinical Ops,Operations Lead,0,1,Active
+790,5,IT Infrastructure,Database Admin,0,1,Active
+791,19,IT Infrastructure,SOC Analyst,0,1,Active
+792,11,Engineering,DevOps Engineer,0,1,Active
+793,4,Engineering,DevOps Engineer,1,1,Active
+794,21,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+795,24,IT Infrastructure,Database Admin,0,1,Active
+796,22,Finance,Financial Analyst,0,1,Active
+797,22,Executive,IT Director,0,0,Active
+798,24,Clinical Ops,Operations Lead,0,1,Active
+799,25,Finance,Payroll Specialist,0,0,Active
+800,8,IT Infrastructure,Network Engineer,0,0,Active
+801,1,Engineering,Software Engineer,0,1,Contractor
+802,4,Clinical Ops,Ward Supervisor,0,1,Active
+803,18,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+804,2,Engineering,Software Engineer,0,1,Active
+805,3,IT Infrastructure,Database Admin,0,1,Active
+806,18,Executive,IT Director,1,1,Active
+807,22,Clinical Ops,Operations Lead,0,1,Active
+808,15,Engineering,Software Engineer,0,1,Active
+809,11,Clinical Ops,Clinical Systems Coordinator,0,0,Contractor
+810,17,Finance,Financial Analyst,0,1,Active
+811,7,Engineering,Platform Engineer,1,1,Active
+812,14,IT Infrastructure,Database Admin,0,1,Active
+813,8,IT Infrastructure,Database Admin,0,1,Active
+814,19,IT Infrastructure,SOC Analyst,0,1,Active
+815,5,Clinical Ops,Ward Supervisor,0,1,On Leave
+816,20,Engineering,Platform Engineer,0,0,Active
+817,5,Engineering,Software Engineer,0,0,Active
+818,25,Engineering,Software Engineer,0,1,Active
+819,4,HR & Legal,Compliance Counsel,0,0,Active
+820,22,Clinical Ops,Clinical Systems Coordinator,0,0,Active
+821,24,IT Infrastructure,SOC Analyst,1,1,Active
+822,3,HR & Legal,Compliance Counsel,0,1,Active
+823,4,Engineering,DevOps Engineer,0,1,On Leave
+824,6,IT Infrastructure,Database Admin,0,1,Active
+825,16,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+826,11,Finance,Controller,0,1,Active
+827,17,Engineering,Software Engineer,1,1,Active
+828,4,Engineering,Platform Engineer,0,1,Active
+829,25,Engineering,DevOps Engineer,0,0,Active
+830,7,Engineering,DevOps Engineer,0,1,Contractor
+831,1,IT Infrastructure,SOC Analyst,0,1,Active
+832,9,HR & Legal,People Operations,0,1,Active
+833,15,Engineering,Software Engineer,0,1,Active
+834,5,Executive,Risk Officer,1,1,Active
+835,17,Clinical Ops,Clinical Systems Coordinator,0,0,Active
+836,25,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+837,13,HR & Legal,People Operations,0,1,Active
+838,19,Clinical Ops,Ward Supervisor,0,1,Contractor
+839,7,HR & Legal,Compliance Counsel,0,1,Active
+840,21,Engineering,Software Engineer,0,0,Active
+841,6,Finance,Payroll Specialist,0,1,Active
+842,23,Finance,Controller,0,1,Active
+843,5,HR & Legal,HR Specialist,0,0,Active
+844,18,IT Infrastructure,SOC Analyst,0,1,Active
+845,9,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+846,7,Finance,Payroll Specialist,0,1,Active
+847,24,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+848,22,Executive,IT Director,1,1,Active
+849,13,Finance,Financial Analyst,0,1,Active
+850,16,Engineering,Software Engineer,0,1,Active
+851,19,HR & Legal,People Operations,0,1,Active
+852,3,Engineering,DevOps Engineer,1,1,On Leave
+853,22,Engineering,Platform Engineer,1,1,Active
+854,16,Clinical Ops,Operations Lead,0,1,Active
+855,16,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+856,13,IT Infrastructure,Database Admin,1,1,Contractor
+857,10,Finance,Payroll Specialist,0,1,Active
+858,14,Engineering,Software Engineer,0,1,Active
+859,6,Finance,Controller,0,1,Active
+860,10,IT Infrastructure,Network Engineer,0,0,Active
+861,10,Executive,Risk Officer,0,0,Active
+862,2,Engineering,DevOps Engineer,0,1,Active
+863,12,Finance,Financial Analyst,0,0,Active
+864,12,Engineering,DevOps Engineer,0,1,Active
+865,8,Clinical Ops,Operations Lead,0,1,Active
+866,14,Clinical Ops,Operations Lead,0,1,Active
+867,23,HR & Legal,Compliance Counsel,0,1,Active
+868,20,Clinical Ops,Operations Lead,0,1,Active
+869,14,IT Infrastructure,SOC Analyst,0,1,Contractor
+870,3,HR & Legal,Compliance Counsel,0,1,On Leave
+871,18,Engineering,Platform Engineer,0,0,Active
+872,9,Finance,Financial Analyst,0,1,Active
+873,22,IT Infrastructure,Database Admin,0,1,Active
+874,11,Clinical Ops,Operations Lead,0,0,Active
+875,2,Engineering,DevOps Engineer,0,1,Active
+876,19,Executive,IT Director,0,1,Contractor
+877,20,Finance,Financial Analyst,0,1,Active
+878,1,IT Infrastructure,SOC Analyst,1,0,On Leave
+879,24,HR & Legal,People Operations,0,1,Active
+880,9,HR & Legal,People Operations,0,1,Active
+881,10,Engineering,Software Engineer,0,1,Active
+882,4,Finance,Controller,0,1,Active
+883,1,Finance,Controller,0,1,Active
+884,11,Engineering,Platform Engineer,0,1,Contractor
+885,3,IT Infrastructure,Network Engineer,1,1,Active
+886,14,Finance,Financial Analyst,0,0,Contractor
+887,25,IT Infrastructure,Systems Admin,0,1,Active
+888,13,Engineering,Software Engineer,0,0,Contractor
+889,25,Engineering,Software Engineer,1,1,Active
+890,25,Engineering,Platform Engineer,1,1,Active
+891,22,HR & Legal,HR Specialist,0,1,Active
+892,13,IT Infrastructure,Network Engineer,0,0,Active
+893,4,Engineering,DevOps Engineer,1,1,Active
+894,18,Engineering,DevOps Engineer,0,1,Active
+895,25,IT Infrastructure,SOC Analyst,0,0,Active
+896,8,Finance,Financial Analyst,0,0,Active
+897,9,Engineering,Platform Engineer,1,1,Active
+898,1,HR & Legal,Compliance Counsel,0,1,Active
+899,9,IT Infrastructure,Network Engineer,0,0,Active
+900,4,Engineering,DevOps Engineer,1,1,Active
+901,18,Clinical Ops,Operations Lead,0,1,Active
+902,24,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+903,5,IT Infrastructure,Network Engineer,0,1,Contractor
+904,20,HR & Legal,People Operations,0,1,Active
+905,7,Finance,Financial Analyst,0,1,Active
+906,22,Finance,Financial Analyst,0,1,Active
+907,23,IT Infrastructure,Network Engineer,0,1,Active
+908,7,Engineering,Software Engineer,0,1,Active
+909,13,Engineering,DevOps Engineer,0,0,Contractor
+910,22,IT Infrastructure,Database Admin,1,1,Active
+911,10,HR & Legal,HR Specialist,0,0,Active
+912,17,HR & Legal,Compliance Counsel,0,1,Active
+913,24,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+914,20,Engineering,Software Engineer,0,1,Active
+915,2,IT Infrastructure,Systems Admin,0,1,Active
+916,13,Finance,Payroll Specialist,0,1,Active
+917,3,Engineering,Platform Engineer,0,1,Active
+918,7,HR & Legal,Compliance Counsel,0,1,Active
+919,13,HR & Legal,HR Specialist,0,0,Active
+920,1,Clinical Ops,Ward Supervisor,0,1,Active
+921,22,Engineering,Software Engineer,0,1,Active
+922,8,HR & Legal,Compliance Counsel,0,1,Active
+923,20,Clinical Ops,Operations Lead,0,0,Active
+924,22,Engineering,Platform Engineer,1,1,Contractor
+925,10,Engineering,DevOps Engineer,1,1,Active
+926,8,Finance,Controller,0,0,Contractor
+927,18,Finance,Payroll Specialist,0,1,Active
+928,17,Finance,Financial Analyst,0,1,Active
+929,22,Engineering,Platform Engineer,1,1,Active
+930,17,IT Infrastructure,Database Admin,0,1,Active
+931,23,Engineering,DevOps Engineer,0,0,Active
+932,24,IT Infrastructure,Database Admin,0,1,Contractor
+933,14,HR & Legal,People Operations,0,1,Active
+934,13,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+935,8,IT Infrastructure,Network Engineer,0,0,Active
+936,21,HR & Legal,HR Specialist,0,1,Active
+937,25,HR & Legal,People Operations,0,1,Active
+938,23,IT Infrastructure,SOC Analyst,0,1,Active
+939,16,Finance,Controller,0,1,Active
+940,22,Finance,Financial Analyst,0,1,Active
+941,5,Engineering,Platform Engineer,0,1,Active
+942,10,Engineering,Platform Engineer,0,1,Active
+943,24,IT Infrastructure,SOC Analyst,0,0,Active
+944,20,Engineering,DevOps Engineer,1,1,Active
+945,7,HR & Legal,Compliance Counsel,0,1,Active
+946,25,Executive,VP Operations,0,1,Active
+947,7,Engineering,Software Engineer,1,1,Active
+948,2,Clinical Ops,Clinical Systems Coordinator,0,1,Contractor
+949,4,Clinical Ops,Ward Supervisor,0,1,Active
+950,11,Clinical Ops,Ward Supervisor,0,0,Active
+951,17,Engineering,DevOps Engineer,0,1,Active
+952,1,Engineering,Platform Engineer,1,1,Active
+953,6,Engineering,DevOps Engineer,0,1,Active
+954,25,Engineering,Software Engineer,0,1,Active
+955,22,Engineering,Software Engineer,1,0,Active
+956,17,Engineering,DevOps Engineer,1,1,Active
+957,22,HR & Legal,Compliance Counsel,0,1,Contractor
+958,5,Clinical Ops,Operations Lead,0,1,Active
+959,7,Clinical Ops,Operations Lead,0,0,Active
+960,24,HR & Legal,People Operations,0,1,Active
+961,10,HR & Legal,HR Specialist,0,1,Active
+962,13,Clinical Ops,Operations Lead,0,1,Active
+963,9,Engineering,Software Engineer,0,1,Active
+964,7,Finance,Controller,0,1,Active
+965,20,IT Infrastructure,Database Admin,0,0,On Leave
+966,8,Clinical Ops,Operations Lead,0,1,Active
+967,15,IT Infrastructure,Network Engineer,0,0,Active
+968,20,IT Infrastructure,Systems Admin,0,0,Active
+969,8,HR & Legal,People Operations,0,1,Active
+970,19,Engineering,Platform Engineer,0,0,Active
+971,12,Finance,Financial Analyst,0,1,Active
+972,21,Engineering,Platform Engineer,1,1,Active
+973,5,Engineering,Platform Engineer,1,1,Active
+974,21,Executive,IT Director,0,1,Contractor
+975,22,Engineering,DevOps Engineer,1,1,Active
+976,13,HR & Legal,People Operations,0,0,Active
+977,17,IT Infrastructure,Network Engineer,0,1,Active
+978,22,Engineering,Platform Engineer,0,1,Active
+979,19,IT Infrastructure,SOC Analyst,0,1,Contractor
+980,19,HR & Legal,Compliance Counsel,0,1,Active
+981,8,IT Infrastructure,Systems Admin,1,1,Active
+982,1,Engineering,Software Engineer,0,1,Active
+983,8,HR & Legal,People Operations,0,1,Contractor
+984,13,Clinical Ops,Operations Lead,0,1,Active
+985,14,HR & Legal,HR Specialist,0,1,Active
+986,25,Finance,Controller,1,1,On Leave
+987,3,HR & Legal,HR Specialist,0,1,Active
+988,10,HR & Legal,People Operations,0,1,Active
+989,19,Executive,IT Director,0,0,Active
+990,22,IT Infrastructure,Systems Admin,0,0,Active
+991,3,Clinical Ops,Ward Supervisor,0,1,Active
+992,9,Executive,IT Director,0,1,Contractor
+993,6,Executive,IT Director,0,1,Active
+994,1,IT Infrastructure,Systems Admin,0,0,Active
+995,22,HR & Legal,HR Specialist,0,1,Active
+996,3,Engineering,DevOps Engineer,1,1,On Leave
+997,19,Clinical Ops,Clinical Systems Coordinator,0,1,Active
+998,16,Finance,Controller,0,1,Active
+999,6,HR & Legal,HR Specialist,0,1,Active
+1000,16,Clinical Ops,Ward Supervisor,0,0,Active

@@ -1,0 +1,1001 @@
+﻿alert_id,user_id,endpoint_id,site_id,alert_ts_utc,mitre_technique_id,mitre_tactic,alert_title,severity,analyst_disposition,is_attack_chain
+1,2421,649,21,2025-01-03 20:39:21.031000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Low,Closed - False Positive,0
+2,135,823,9,2025-01-24 16:31:38.371000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Critical,Escalated,0
+3,714,1817,6,2025-01-09 09:05:37.501000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Medium,Investigating,0
+4,363,2071,23,2025-01-16 22:43:05.348000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Escalated,0
+5,369,2430,22,2025-01-05 17:09:24.779000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Escalated,0
+6,238,584,22,2025-01-17 00:17:16.762000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Investigating,0
+7,1970,109,23,2025-01-02 19:13:15.446000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Closed - False Positive,0
+8,2129,1295,7,2025-01-21 02:50:17.285000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Confirmed Incident,0
+9,185,1116,1,2025-01-14 15:34:22.966000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Closed - False Positive,0
+10,1492,2299,14,2025-01-29 22:55:29.802000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Closed - False Positive,0
+11,1485,2124,25,2025-01-13 11:59:31.913000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Closed - False Positive,0
+12,630,1834,23,2025-01-15 10:20:57.158000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Closed - False Positive,0
+13,1991,405,16,2025-01-16 15:30:53.106000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Investigating,0
+14,183,2226,12,2025-01-09 08:54:32.192000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Escalated,0
+15,136,554,21,2025-01-07 19:47:51.196000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Confirmed Incident,0
+16,114,1763,5,2025-01-25 18:30:22.350000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,High,Closed - False Positive,0
+17,1812,1420,22,2025-01-24 13:28:52.515000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Investigating,0
+18,1243,578,12,2025-01-17 19:44:37.890000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Escalated,0
+19,1950,1559,22,2025-01-16 23:46:21.826000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Closed - False Positive,0
+20,2099,2246,13,2025-01-20 21:41:33.534000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Investigating,0
+21,41,2007,4,2025-01-30 13:57:51.947000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Low,Closed - False Positive,0
+22,288,2011,12,2025-01-16 21:32:54.523000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Investigating,0
+23,1906,509,9,2025-01-20 15:52:47.423000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Closed - False Positive,0
+24,671,1230,17,2025-01-29 10:12:33.060000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Closed - False Positive,0
+25,285,594,23,2025-01-11 21:21:09.336000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Closed - False Positive,0
+26,605,464,12,2025-01-08 17:05:30.327000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Critical,Investigating,0
+27,84,1105,21,2025-01-20 22:55:40.443000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Investigating,0
+28,296,1410,4,2025-01-02 14:52:11.085000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Closed - False Positive,0
+29,1872,2350,6,2025-01-06 15:19:53.813000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,High,Closed - False Positive,0
+30,709,731,20,2025-01-16 19:12:36.197000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Closed - False Positive,0
+31,1462,2265,9,2025-01-10 00:48:39.519000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Closed - False Positive,0
+32,2253,2080,4,2025-01-29 18:23:31.805000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Escalated,0
+33,359,2396,22,2025-01-03 00:42:45.936000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Confirmed Incident,0
+34,94,1437,2,2025-01-04 00:08:54.422000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Closed - False Positive,0
+35,956,2059,13,2025-01-10 19:06:06.137000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Closed - False Positive,0
+36,300,2183,21,2025-01-01 22:12:30.310000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Confirmed Incident,0
+37,2475,2180,8,2025-01-18 07:21:43.444000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Critical,Closed - False Positive,0
+38,275,1374,8,2025-01-01 05:00:39.957000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Closed - False Positive,0
+39,736,1847,17,2025-01-02 06:47:15.142000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Closed - False Positive,0
+40,759,471,4,2025-01-19 16:23:41.243000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Closed - False Positive,0
+41,98,347,7,2025-01-13 06:31:46.684000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Investigating,0
+42,2375,332,12,2025-01-09 17:34:47.624000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Escalated,0
+43,1552,590,8,2025-01-03 08:11:36.178000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Escalated,0
+44,1974,520,1,2025-01-09 11:33:06.079000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Investigating,0
+45,1841,1489,12,2025-01-15 08:34:49.018000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Low,Confirmed Incident,0
+46,2202,911,6,2025-01-30 14:53:01.539000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Confirmed Incident,0
+47,1853,1884,18,2025-01-03 08:31:32.625000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Investigating,0
+48,264,249,2,2025-01-21 21:47:24.972000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Confirmed Incident,0
+49,1994,612,23,2025-01-14 19:37:44.273000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Investigating,0
+50,1517,987,23,2025-01-21 15:10:31.684000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Investigating,0
+51,917,2459,3,2025-01-18 00:51:37.281000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Confirmed Incident,0
+52,1011,2154,23,2025-01-03 15:28:32.317000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Investigating,0
+53,226,1812,11,2025-01-28 16:29:32.685000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Escalated,0
+54,2437,568,8,2025-01-24 10:26:48.006000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Investigating,0
+55,1113,2119,16,2025-01-06 08:05:25.293000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Closed - False Positive,0
+56,343,1732,14,2025-01-17 12:50:23.219000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Escalated,1
+57,486,245,21,2025-01-30 19:42:31.549000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Closed - False Positive,0
+58,2274,1679,1,2025-01-10 22:19:34.285000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Critical,Escalated,0
+59,2218,874,19,2025-01-10 07:35:52.193000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Confirmed Incident,1
+60,579,366,18,2025-01-08 15:11:23.567000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Investigating,0
+61,536,1273,23,2025-01-28 15:19:31.210000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Investigating,0
+62,714,1146,1,2025-01-10 17:00:59.858000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Confirmed Incident,0
+63,185,2090,24,2025-01-29 17:35:46.907000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Low,Closed - False Positive,0
+64,230,1215,8,2025-01-06 00:11:03.101000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Critical,Investigating,0
+65,699,2405,23,2025-01-14 15:46:04.708000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Escalated,0
+66,1376,1664,11,2025-01-20 19:02:55.561000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Confirmed Incident,0
+67,1893,2265,9,2025-01-09 05:17:33.671000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Closed - False Positive,0
+68,1094,2109,7,2025-01-09 10:18:07.618000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Low,Escalated,0
+69,365,1392,23,2025-01-05 19:32:25.663000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Critical,Closed - False Positive,0
+70,715,993,25,2025-01-17 12:07:44.160000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Closed - False Positive,0
+71,1041,1416,11,2025-01-13 09:45:20.310000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Critical,Investigating,0
+72,135,714,12,2025-01-10 18:50:26.866000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Escalated,0
+73,1139,192,19,2025-01-03 21:10:32.189000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Investigating,0
+74,671,1230,17,2025-01-28 09:53:01.083000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Confirmed Incident,0
+75,1037,1886,18,2025-01-05 07:28:54.524000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Investigating,0
+76,886,2485,14,2025-01-10 21:58:26.085000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Investigating,0
+77,1453,476,17,2025-01-02 21:04:34.549000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Critical,Closed - False Positive,0
+78,619,1633,19,2025-01-28 22:40:29.176000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Low,Investigating,0
+79,1994,2368,17,2025-01-08 22:35:44.266000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Investigating,0
+80,1360,2375,8,2025-01-03 04:31:16.946000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Closed - False Positive,0
+81,863,525,12,2025-01-17 17:19:44.036000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Medium,Escalated,0
+82,1796,360,17,2025-01-26 20:27:43.444000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Critical,Investigating,0
+83,374,1439,14,2025-01-21 17:17:18.175000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Confirmed Incident,0
+84,365,1923,25,2025-01-20 01:24:47.820000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Closed - False Positive,0
+85,2070,719,6,2025-01-12 17:31:30.984000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Low,Closed - False Positive,0
+86,240,1463,23,2025-01-27 20:31:59.103000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Investigating,0
+87,1582,163,3,2025-01-31 00:47:33.168000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Investigating,0
+88,688,263,8,2025-01-07 08:28:46.137000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Low,Investigating,0
+89,688,1285,5,2025-01-21 21:30:21.660000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,High,Investigating,0
+90,1227,1125,11,2025-01-31 00:08:28.305000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Confirmed Incident,0
+91,2074,1045,25,2025-01-21 13:16:36.045000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Escalated,0
+92,1606,1871,16,2025-01-15 09:49:19.648000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Low,Investigating,1
+93,2122,680,23,2025-01-14 23:31:20.392000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Investigating,0
+94,2437,2121,24,2025-01-16 20:48:50.802000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Closed - False Positive,0
+95,366,1208,12,2025-01-03 16:16:01.860000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Critical,Closed - False Positive,0
+96,1996,2206,23,2025-01-11 02:47:05.835000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Investigating,1
+97,348,907,2,2025-01-02 03:35:24.021000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Escalated,0
+98,422,2284,5,2025-01-01 11:45:19.843000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,0
+99,503,2222,22,2025-01-24 02:56:51.442000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Closed - False Positive,0
+100,177,879,9,2025-01-17 22:02:35.156000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Escalated,0
+101,817,2394,17,2025-01-10 13:52:18.284000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Critical,Investigating,0
+102,239,967,20,2025-01-16 19:46:12.325000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Escalated,0
+103,1238,1557,7,2025-01-06 15:53:55.821000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Investigating,0
+104,81,1539,8,2025-01-27 05:42:26.348000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Confirmed Incident,0
+105,1586,860,1,2025-01-15 20:14:23.568000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Closed - False Positive,0
+106,1243,570,13,2025-01-21 20:05:22.941000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Low,Closed - False Positive,0
+107,371,1505,1,2025-01-16 17:37:02.943000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Investigating,0
+108,495,1644,12,2025-01-15 18:20:00.873000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Investigating,0
+109,426,271,23,2025-01-02 21:10:29.944000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Confirmed Incident,0
+110,206,2018,10,2025-01-24 07:02:16.436000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Escalated,0
+111,2167,1318,25,2025-01-07 14:00:39.093000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Closed - False Positive,0
+112,1758,1627,4,2025-01-14 14:53:06.661000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Confirmed Incident,0
+113,1714,798,7,2025-01-16 23:17:32.858000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Closed - False Positive,0
+114,323,1951,2,2025-01-16 18:27:05.634000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Low,Closed - False Positive,0
+115,2070,719,6,2025-01-05 14:25:00.024000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Investigating,0
+116,1167,2017,17,2025-01-24 03:54:37.213000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Critical,Closed - False Positive,0
+117,2080,1695,8,2025-01-03 08:02:56.210000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Closed - False Positive,0
+118,136,710,9,2025-01-09 13:34:56.788000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Escalated,0
+119,1416,2276,24,2025-01-08 20:10:08.210000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Investigating,0
+120,462,965,6,2025-01-09 05:48:16.619000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Low,Investigating,0
+121,905,877,15,2025-01-06 18:36:24.010000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Escalated,0
+122,449,298,20,2025-01-20 02:08:24.125000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Closed - False Positive,0
+123,679,2474,17,2025-01-27 00:38:14.995000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Medium,Investigating,0
+124,113,233,18,2025-01-16 02:11:14.431000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Closed - False Positive,0
+125,1703,904,24,2025-01-18 22:50:44.934000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Critical,Closed - False Positive,0
+126,124,2338,5,2025-01-21 23:30:08.770000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Closed - False Positive,0
+127,1961,1321,20,2025-01-27 12:24:33.372000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Escalated,0
+128,183,529,20,2025-01-09 15:06:28.172000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Escalated,0
+129,609,1861,12,2025-01-23 05:31:55.744000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Closed - False Positive,0
+130,585,804,12,2025-01-02 21:41:01.718000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Investigating,0
+131,939,1161,16,2025-01-17 21:37:41.696000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Investigating,0
+132,1979,904,24,2025-01-30 15:10:25.655000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Investigating,1
+133,636,2335,7,2025-01-28 07:00:34.354000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Closed - False Positive,0
+134,149,2306,8,2025-01-22 22:38:44.854000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Investigating,0
+135,240,1530,19,2025-01-07 18:21:22.518000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Critical,Confirmed Incident,0
+136,223,1781,14,2025-01-11 20:00:02.830000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Escalated,0
+137,905,959,7,2025-01-13 02:39:13.276000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,High,Closed - False Positive,0
+138,146,2283,10,2025-01-03 17:43:08.997000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Investigating,0
+139,1252,838,17,2025-01-18 18:20:06.707000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Low,Investigating,1
+140,524,1092,17,2025-01-07 14:23:03.841000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Closed - False Positive,0
+141,815,1904,5,2025-01-17 09:10:07.692000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Investigating,0
+142,563,474,21,2025-01-22 09:14:00.963000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Investigating,0
+143,2151,1667,15,2025-01-23 12:46:06.346000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Investigating,0
+144,1689,724,21,2025-01-16 14:39:03.807000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,High,Escalated,0
+145,1821,1321,20,2025-01-09 13:39:28.421000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Closed - False Positive,0
+146,399,1867,17,2025-01-19 00:57:02.038000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Escalated,0
+147,706,99,8,2025-01-29 01:59:43.115000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Confirmed Incident,0
+148,536,531,11,2025-01-15 20:12:09.365000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Medium,Closed - False Positive,0
+149,374,2406,1,2025-01-23 13:30:24.409000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Investigating,0
+150,2302,827,8,2025-01-08 02:32:37.611000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Low,Escalated,0
+151,1169,2331,25,2025-01-15 23:30:42.517000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Critical,Escalated,0
+152,29,2499,12,2025-01-22 18:06:52.018000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Closed - False Positive,0
+153,395,2371,11,2025-01-28 22:40:35.086000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Low,Closed - False Positive,0
+154,240,1530,19,2025-01-15 15:39:45.514000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Closed - False Positive,0
+155,218,991,4,2025-01-06 20:09:37.707000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Investigating,0
+156,714,2121,24,2025-01-24 22:43:30.001000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Investigating,0
+157,764,1818,7,2025-01-23 00:42:08.970000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Escalated,0
+158,261,1440,19,2025-01-15 22:21:59.276000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Closed - False Positive,0
+159,185,2090,24,2025-01-08 19:40:29.759000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Escalated,0
+160,1812,2179,22,2025-01-10 06:34:22.825000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Low,Escalated,0
+161,1647,1048,23,2025-01-27 15:06:57.255000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Escalated,0
+162,339,418,15,2025-01-06 18:43:36.647000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Critical,Investigating,0
+163,2222,1833,23,2025-01-18 03:40:50.837000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Closed - False Positive,0
+164,2417,1767,10,2025-01-27 09:44:50.240000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Critical,Investigating,0
+165,2303,869,8,2025-01-16 23:23:32.874000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Closed - False Positive,0
+166,526,2209,5,2025-01-24 13:43:20.267000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Confirmed Incident,0
+167,2292,1490,1,2025-01-03 22:23:38.591000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Critical,Closed - False Positive,0
+168,2115,2060,23,2025-01-27 19:15:09.358000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Critical,Closed - False Positive,0
+169,382,1019,22,2025-01-27 00:44:04.465000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Confirmed Incident,0
+170,42,2345,16,2025-01-14 13:09:22.112000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Escalated,0
+171,85,536,1,2025-01-17 13:45:57.808000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Investigating,0
+172,1578,934,10,2025-01-14 05:26:01.340000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Critical,Escalated,1
+173,268,518,10,2025-01-01 13:57:56.276000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Critical,Investigating,0
+174,301,409,3,2025-01-29 19:08:48.134000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Investigating,0
+175,883,942,1,2025-01-03 13:49:02.621000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Low,Investigating,0
+176,133,1257,9,2025-01-17 14:44:28.263000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Escalated,0
+177,714,1146,1,2025-01-27 17:19:21.373000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Closed - False Positive,0
+178,687,1684,3,2025-01-24 18:30:11.057000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Escalated,0
+179,253,1769,16,2025-01-15 16:02:06.946000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,0
+180,682,1181,12,2025-01-03 03:35:56.745000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Low,Closed - False Positive,0
+181,178,1467,6,2025-01-16 15:30:50.048000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Confirmed Incident,1
+182,1254,1655,3,2025-01-03 18:04:03.332000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,High,Closed - False Positive,0
+183,206,910,2,2025-01-09 01:42:13.938000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Closed - False Positive,0
+184,1804,1535,6,2025-01-24 01:20:05.992000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Confirmed Incident,0
+185,342,366,18,2025-01-17 04:51:25.328000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Closed - False Positive,0
+186,449,298,20,2025-01-16 23:10:30.398000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Closed - False Positive,0
+187,2155,2217,24,2025-01-30 19:10:31.991000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Investigating,0
+188,407,1536,19,2025-01-30 23:17:04.937000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Investigating,0
+189,449,298,20,2025-01-02 18:11:53.126000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Escalated,0
+190,2189,655,4,2025-01-18 14:11:26.344000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Low,Investigating,0
+191,1344,412,7,2025-01-20 20:29:01.079000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Critical,Escalated,0
+192,19,1216,13,2025-01-17 22:25:53.294000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Escalated,0
+193,306,2019,8,2025-01-03 06:14:13.822000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Closed - False Positive,0
+194,2217,1611,14,2025-01-14 14:46:02.141000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Closed - False Positive,1
+195,1267,1528,1,2025-01-01 23:16:44.003000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Confirmed Incident,0
+196,884,1185,11,2025-01-16 01:31:28.619000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Closed - False Positive,0
+197,1889,2342,11,2025-01-22 12:46:47.850000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Investigating,0
+198,2397,220,18,2025-01-23 14:17:10.807000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Confirmed Incident,1
+199,1981,1713,24,2025-01-17 15:53:36.090000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Closed - False Positive,0
+200,511,777,15,2025-01-21 20:49:40.339000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Escalated,0
+201,1312,1272,22,2025-01-06 20:20:55.716000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Investigating,0
+202,523,1916,19,2025-01-09 14:33:26.075000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Escalated,0
+203,617,163,3,2025-01-26 14:04:30.813000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Closed - False Positive,0
+204,91,185,21,2025-01-28 03:52:08.257000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Escalated,0
+205,1317,2143,11,2025-01-15 15:36:44.049000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Escalated,0
+206,2217,1728,20,2025-01-16 18:51:26.602000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Escalated,0
+207,945,127,20,2025-01-14 10:32:14.733000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Confirmed Incident,0
+208,1151,1177,25,2025-01-02 08:56:09.517000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Low,Confirmed Incident,0
+209,2015,1004,21,2025-01-30 16:16:33.005000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Medium,Closed - False Positive,0
+210,1480,1518,22,2025-01-26 10:49:53.008000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Closed - False Positive,0
+211,2016,1362,21,2025-01-22 16:38:04.636000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Escalated,0
+212,603,216,8,2025-01-07 22:32:09.503000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Low,Investigating,0
+213,1924,2272,11,2025-01-04 18:26:55.045000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Escalated,0
+214,620,398,21,2025-01-14 16:40:14.033000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Closed - False Positive,0
+215,1407,1606,2,2025-01-02 22:48:27.850000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Closed - False Positive,0
+216,2154,841,11,2025-01-06 14:11:36.654000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Escalated,0
+217,732,1308,2,2025-01-18 02:56:46.997000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Closed - False Positive,0
+218,2302,2480,9,2025-01-17 18:51:26.939000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Critical,Escalated,0
+219,1420,713,11,2025-01-27 15:05:37.562000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Investigating,0
+220,1008,1513,1,2025-01-10 19:26:47.095000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Escalated,0
+221,1437,308,22,2025-01-03 17:56:15.518000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Low,Investigating,0
+222,323,1644,12,2025-01-20 23:59:00.549000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,0
+223,886,736,22,2025-01-02 23:52:18.491000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Escalated,0
+224,205,263,8,2025-01-29 08:49:00.567000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Investigating,0
+225,2363,126,16,2025-01-16 08:23:25.242000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Closed - False Positive,0
+226,1853,1013,21,2025-01-12 03:55:16.443000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Escalated,1
+227,398,63,24,2025-01-18 19:03:49.849000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Escalated,0
+228,97,1254,8,2025-01-22 21:28:29.329000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Closed - False Positive,0
+229,1967,2046,11,2025-01-16 15:56:25.355000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Investigating,0
+230,1373,1856,2,2025-01-24 18:16:38.099000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Closed - False Positive,0
+231,288,2011,12,2025-01-17 17:32:48.969000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Investigating,0
+232,1762,2129,2,2025-01-24 16:57:29.043000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Critical,Investigating,0
+233,964,908,3,2025-01-22 23:08:34.710000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Investigating,0
+234,675,127,20,2025-01-23 12:13:53.082000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Investigating,0
+235,1215,135,17,2025-01-15 13:37:32.539000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Confirmed Incident,0
+236,1360,357,15,2025-01-07 15:07:01.909000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Closed - False Positive,0
+237,1866,1796,18,2025-01-21 06:46:24.703000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Low,Escalated,0
+238,1334,1726,18,2025-01-22 00:27:23.477000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Confirmed Incident,0
+239,81,1539,8,2025-01-03 00:02:24.113000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Critical,Investigating,0
+240,462,1283,1,2025-01-01 23:47:19.695000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Closed - False Positive,0
+241,2445,294,21,2025-01-27 19:54:12.567000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Investigating,0
+242,41,2284,5,2025-01-06 12:22:28.853000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Critical,Investigating,0
+243,726,838,17,2025-01-19 17:17:48.508000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Closed - False Positive,1
+244,596,1931,21,2025-01-29 08:03:55.125000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Investigating,0
+245,2193,2241,1,2025-01-27 18:59:19.241000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Closed - False Positive,0
+246,536,2224,3,2025-01-15 05:52:00.692000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Confirmed Incident,0
+247,52,515,4,2025-01-11 05:18:45.152000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Critical,Closed - False Positive,0
+248,1165,361,23,2025-01-27 13:36:50.259000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Closed - False Positive,0
+249,1832,1751,23,2025-01-28 23:06:14.952000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Closed - False Positive,0
+250,1864,719,6,2025-01-28 12:47:52.522000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Investigating,0
+251,1619,1143,16,2025-01-14 17:16:45.630000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Investigating,0
+252,526,2209,5,2025-01-26 20:43:35.429000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Investigating,0
+253,702,1876,22,2025-01-18 19:40:44.600000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Closed - False Positive,0
+254,696,175,5,2025-01-16 12:36:30.340000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Investigating,0
+255,578,1657,23,2025-01-22 08:17:43.764000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Closed - False Positive,0
+256,42,867,25,2025-01-23 17:11:25.068000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Investigating,0
+257,653,14,13,2025-01-22 16:57:33.003000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Investigating,0
+258,2338,784,23,2025-01-21 09:20:20.887000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Closed - False Positive,0
+259,1373,1614,13,2025-01-23 00:43:27.521000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Low,Closed - False Positive,0
+260,657,469,20,2025-01-20 09:59:29.598000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Closed - False Positive,0
+261,1827,881,24,2025-01-27 20:02:27.479000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Medium,Escalated,0
+262,524,2112,23,2025-01-28 00:26:30.943000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Critical,Investigating,0
+263,495,1542,12,2025-01-27 17:13:14.281000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Critical,Closed - False Positive,0
+264,714,1637,7,2025-01-20 03:54:41.709000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Investigating,0
+265,245,215,23,2025-01-24 15:29:47.906000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Critical,Investigating,0
+266,285,2016,7,2025-01-15 23:44:36.018000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Escalated,0
+267,216,866,12,2025-01-10 18:49:00.460000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Escalated,0
+268,507,1169,3,2025-01-11 11:41:48.362000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Confirmed Incident,0
+269,687,826,25,2025-01-22 07:46:57.556000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Confirmed Incident,0
+270,2104,2485,14,2025-01-02 00:10:17.931000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Low,Closed - False Positive,0
+271,394,478,9,2025-01-14 17:34:09.222000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Critical,Investigating,0
+272,1229,655,4,2025-01-30 21:15:08.881000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Closed - False Positive,0
+273,1688,2471,12,2025-01-23 16:02:43.018000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Confirmed Incident,0
+274,670,2351,18,2025-01-01 23:21:08.913000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Closed - False Positive,0
+275,499,139,21,2025-01-13 15:54:49.254000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Confirmed Incident,1
+276,2122,1621,12,2025-01-11 07:54:29.214000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Low,Closed - False Positive,0
+277,432,2331,25,2025-01-10 17:14:35.030000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Investigating,0
+278,1703,1222,15,2025-01-17 17:34:01.548000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Closed - False Positive,0
+279,2287,2154,23,2025-01-03 19:11:29.232000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Low,Escalated,0
+280,1004,534,23,2025-01-02 00:53:05.874000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Low,Closed - False Positive,0
+281,523,974,7,2025-01-30 12:24:51.292000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Investigating,0
+282,2352,2031,17,2025-01-16 05:17:19.005000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Investigating,0
+283,1113,2405,23,2025-01-22 15:41:44.191000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Investigating,0
+284,750,2078,20,2025-01-17 20:43:03.306000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Closed - False Positive,0
+285,346,1429,9,2025-01-22 20:42:19.971000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Escalated,0
+286,2311,813,22,2025-01-15 20:14:50.725000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Critical,Investigating,0
+287,1216,236,4,2025-01-20 18:02:46.042000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Low,Confirmed Incident,0
+288,2323,2096,24,2025-01-02 20:10:37.575000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Critical,Closed - False Positive,0
+289,35,266,23,2025-01-13 14:53:32.092000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Closed - False Positive,0
+290,1099,849,5,2025-01-28 14:39:41.468000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Investigating,0
+291,379,631,12,2025-01-07 12:31:10.786000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,1
+292,37,1927,20,2025-01-15 01:52:10.503000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Escalated,0
+293,619,508,22,2025-01-15 16:33:59.344000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Low,Confirmed Incident,0
+294,26,2162,15,2025-01-15 10:24:07.373000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Low,Escalated,0
+295,2252,1945,5,2025-01-01 16:02:12.611000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Critical,Investigating,0
+296,513,1897,17,2025-01-20 20:19:59.858000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Closed - False Positive,0
+297,1064,1465,7,2025-01-09 19:23:19.470000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Closed - False Positive,0
+298,367,807,13,2025-01-23 20:05:44.752000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Escalated,0
+299,1693,1728,20,2025-01-14 13:56:44.290000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Investigating,0
+300,462,2096,24,2025-01-21 09:27:59.114000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Investigating,0
+301,346,1564,20,2025-01-15 14:53:49.838000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Investigating,0
+302,306,2071,23,2025-01-30 05:35:16.091000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Low,Closed - False Positive,0
+303,724,1124,3,2025-01-19 03:00:53.047000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Critical,Investigating,0
+304,1921,1216,13,2025-01-02 15:14:33.938000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Escalated,0
+305,707,2363,11,2025-01-09 15:35:29.421000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Low,Closed - False Positive,0
+306,677,2162,15,2025-01-11 18:56:59.844000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Critical,Closed - False Positive,0
+307,123,2212,11,2025-01-28 16:35:39.155000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Closed - False Positive,0
+308,218,1715,1,2025-01-29 19:34:53.190000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Investigating,0
+309,319,2013,9,2025-01-07 19:29:06.387000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Low,Confirmed Incident,0
+310,1143,1535,6,2025-01-28 20:04:39.946000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Escalated,0
+311,2094,1489,12,2025-01-02 16:56:07.313000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Confirmed Incident,0
+312,1781,2461,12,2025-01-10 23:40:07.924000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Investigating,0
+313,405,2085,8,2025-01-04 19:46:59.415000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Closed - False Positive,0
+314,754,1808,14,2025-01-26 20:08:29.143000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Investigating,0
+315,404,2382,23,2025-01-28 17:42:10.998000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Confirmed Incident,0
+316,59,82,15,2025-01-17 17:20:57.050000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Closed - False Positive,0
+317,1922,2349,1,2025-01-30 22:38:48.111000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Investigating,0
+318,352,1347,19,2025-01-30 18:39:22.075000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Closed - False Positive,0
+319,363,1807,24,2025-01-14 14:05:28.055000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Escalated,0
+320,1275,1964,13,2025-01-31 00:45:33.660000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Closed - False Positive,0
+321,881,1889,14,2025-01-15 00:44:02.435000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Low,Confirmed Incident,0
+322,1585,1415,7,2025-01-22 16:08:55.587000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Escalated,0
+323,354,1175,10,2025-01-24 17:13:09.980000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Low,Investigating,0
+324,754,504,6,2025-01-03 13:40:30.625000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Critical,Closed - False Positive,0
+325,419,697,18,2025-01-23 02:50:42.912000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,High,Confirmed Incident,0
+326,1762,2129,2,2025-01-24 01:36:53.043000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Low,Escalated,0
+327,457,1939,1,2025-01-29 22:38:43.180000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Confirmed Incident,0
+328,363,1232,6,2025-01-01 12:52:12.419000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Closed - False Positive,0
+329,596,1931,21,2025-01-21 20:14:06.406000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Escalated,0
+330,1992,74,15,2025-01-05 17:19:24.214000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Critical,Investigating,0
+331,374,1680,21,2025-01-14 02:01:19.921000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Closed - False Positive,0
+332,323,1644,12,2025-01-24 22:16:19.929000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Investigating,0
+333,1994,951,21,2025-01-22 15:26:35.752000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Closed - False Positive,0
+334,145,270,2,2025-01-23 00:54:56.900000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Critical,Investigating,0
+335,884,753,14,2025-01-29 14:10:02.903000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Low,Closed - False Positive,0
+336,1675,796,14,2025-01-26 05:13:58.947000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Confirmed Incident,1
+337,1162,544,13,2025-01-09 16:07:36.277000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Escalated,0
+338,2204,2411,24,2025-01-09 03:41:29.022000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Escalated,0
+339,1308,1684,3,2025-01-23 19:47:47.793000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Closed - False Positive,0
+340,113,233,18,2025-01-21 07:44:57.841000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Confirmed Incident,0
+341,455,844,2,2025-01-24 01:42:55.009000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Escalated,0
+342,2245,467,6,2025-01-09 12:13:57.639000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Confirmed Incident,0
+343,62,2266,13,2025-01-01 15:36:19.240000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Investigating,0
+344,1509,777,15,2025-01-30 14:48:27.050000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Low,Closed - False Positive,0
+345,245,215,23,2025-01-08 14:23:13.105000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Closed - False Positive,0
+346,540,843,4,2025-01-14 20:09:26.850000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Escalated,0
+347,222,2077,16,2025-01-17 12:29:08.876000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Closed - False Positive,0
+348,1371,44,16,2025-01-30 07:33:24.572000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Low,Escalated,0
+349,2221,969,13,2025-01-20 15:16:26.708000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Closed - False Positive,0
+350,146,2108,7,2025-01-15 13:39:40.170000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Escalated,0
+351,344,2078,20,2025-01-17 12:02:13.910000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Critical,Closed - False Positive,0
+352,1204,2251,13,2025-01-30 20:03:35.123000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Confirmed Incident,0
+353,134,1817,6,2025-01-06 13:38:17.333000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Low,Investigating,0
+354,1691,1105,21,2025-01-10 06:16:00.454000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Critical,Escalated,1
+355,387,115,6,2025-01-03 08:50:49.232000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Low,Investigating,0
+356,1726,1906,21,2025-01-07 15:25:13.643000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Critical,Investigating,1
+357,78,991,4,2025-01-07 23:44:27.104000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Critical,Closed - False Positive,0
+358,503,417,3,2025-01-19 11:52:40.838000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Investigating,0
+359,2006,1779,23,2025-01-21 14:37:10.944000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Investigating,0
+360,354,2015,23,2025-01-02 12:26:11.186000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Escalated,0
+361,1238,1647,18,2025-01-25 05:11:01.828000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Investigating,0
+362,668,1155,22,2025-01-01 22:16:29.418000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,High,Confirmed Incident,0
+363,1586,556,17,2025-01-23 06:01:51.871000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Closed - False Positive,0
+364,20,626,9,2025-01-26 04:38:38.562000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Closed - False Positive,0
+365,97,1691,7,2025-01-03 02:21:29.854000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Escalated,0
+366,352,777,15,2025-01-14 14:02:51.031000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Investigating,0
+367,637,519,16,2025-01-20 07:34:26.542000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Low,Investigating,0
+368,222,2224,3,2025-01-28 20:29:10.070000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Low,Closed - False Positive,0
+369,1725,841,11,2025-01-08 18:00:16.916000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Low,Escalated,0
+370,2025,440,25,2025-01-27 14:10:42.263000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Closed - False Positive,0
+371,1521,2405,23,2025-01-27 19:41:13.683000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,0
+372,313,1360,3,2025-01-17 13:06:31.223000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Critical,Investigating,0
+373,2071,1840,22,2025-01-14 22:24:03.943000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Critical,Investigating,0
+374,1333,551,14,2025-01-14 09:13:08.678000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Closed - False Positive,0
+375,636,2335,7,2025-01-16 02:12:47.994000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Critical,Investigating,0
+376,342,885,2,2025-01-17 20:26:26.869000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Low,Investigating,0
+377,495,1926,19,2025-01-09 22:08:21.317000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Closed - False Positive,0
+378,495,1678,25,2025-01-22 01:31:28.316000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Investigating,0
+379,400,1555,6,2025-01-09 18:16:27.016000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Escalated,0
+380,966,622,8,2025-01-20 22:20:43.511000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Low,Confirmed Incident,0
+381,78,991,4,2025-01-24 15:21:23.148000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Escalated,0
+382,68,622,8,2025-01-21 03:18:24.897000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Escalated,0
+383,1279,819,19,2025-01-03 18:39:51.799000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Closed - False Positive,0
+384,535,2227,16,2025-01-07 08:00:23.775000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Critical,Confirmed Incident,0
+385,1513,850,20,2025-01-21 07:38:03.226000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Investigating,1
+386,629,2374,5,2025-01-27 15:44:37.232000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Low,Escalated,0
+387,962,1917,13,2025-01-07 19:24:22.779000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Confirmed Incident,0
+388,1836,688,1,2025-01-29 10:49:45.389000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Escalated,1
+389,1654,2491,2,2025-01-06 14:15:57.534000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Confirmed Incident,0
+390,2227,1664,11,2025-01-13 19:56:42.150000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Investigating,0
+391,613,290,3,2025-01-30 17:53:58.616000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Closed - False Positive,0
+392,254,2444,14,2025-01-11 03:52:05.286000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Investigating,0
+393,1830,2096,24,2025-01-23 04:15:41.885000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Critical,Escalated,0
+394,26,850,20,2025-01-16 18:51:20.562000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Confirmed Incident,0
+395,922,294,21,2025-01-30 20:28:35.170000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Low,Closed - False Positive,0
+396,578,1657,23,2025-01-27 20:00:13.049000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Investigating,0
+397,419,1700,2,2025-01-18 19:32:32.164000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Investigating,0
+398,2269,1224,22,2025-01-28 17:26:53.674000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Escalated,0
+399,118,666,16,2025-01-14 13:22:54.494000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Investigating,0
+400,134,1817,6,2025-01-30 12:37:50.857000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Closed - False Positive,0
+401,35,2310,1,2025-01-23 13:04:29.307000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Escalated,0
+402,462,1313,12,2025-01-11 00:40:55.019000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Confirmed Incident,0
+403,1396,102,20,2025-01-21 15:09:50.136000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Critical,Investigating,0
+404,687,1684,3,2025-01-30 23:16:24.451000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Investigating,0
+405,299,696,9,2025-01-09 10:58:46.958000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Low,Closed - False Positive,0
+406,444,967,20,2025-01-24 09:47:00.859000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Closed - False Positive,1
+407,2052,2397,9,2025-01-14 08:08:00.280000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Investigating,1
+408,218,1715,1,2025-01-01 09:48:01.231000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Closed - False Positive,0
+409,1156,766,23,2025-01-01 18:40:25.703000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Escalated,0
+410,176,388,8,2025-01-05 23:52:38.938000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,High,Closed - False Positive,0
+411,19,2492,25,2025-01-13 14:56:40.366000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Investigating,0
+412,785,996,4,2025-01-17 05:04:26.984000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Critical,Closed - False Positive,0
+413,230,1470,16,2025-01-10 09:07:03.562000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Escalated,0
+414,1962,2461,12,2025-01-15 02:20:11.990000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Low,Closed - False Positive,0
+415,710,1228,1,2025-01-17 00:54:30.837000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Critical,Investigating,0
+416,1915,449,9,2025-01-03 20:57:32.080000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Escalated,0
+417,1772,1412,10,2025-01-24 20:48:48.502000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Low,Closed - False Positive,0
+418,1352,666,16,2025-01-17 14:26:49.451000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Critical,Escalated,0
+419,2270,778,17,2025-01-13 01:37:05.520000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Confirmed Incident,1
+420,1271,1313,12,2025-01-29 16:33:59.881000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Closed - False Positive,0
+421,98,277,16,2025-01-22 10:53:03.413000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Closed - False Positive,0
+422,288,2011,12,2025-01-08 02:32:39.442000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Low,Closed - False Positive,0
+423,78,991,4,2025-01-20 20:37:16.259000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Low,Investigating,0
+424,395,2371,11,2025-01-27 10:24:56.009000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Investigating,0
+425,1567,1250,21,2025-01-30 14:49:58.094000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Investigating,0
+426,1224,1324,16,2025-01-15 14:39:14.832000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Medium,Investigating,0
+427,1282,1740,8,2025-01-30 03:55:59.011000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Low,Closed - False Positive,0
+428,2401,53,7,2025-01-01 22:25:14.632000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Critical,Closed - False Positive,0
+429,154,1990,11,2025-01-15 21:01:12.046000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,High,Investigating,0
+430,86,2099,17,2025-01-27 07:18:52.125000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Escalated,0
+431,348,1718,13,2025-01-02 21:07:46.187000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Escalated,0
+432,2275,717,7,2025-01-08 04:31:50.349000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Closed - False Positive,0
+433,1585,1665,22,2025-01-24 04:33:38.554000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Low,Confirmed Incident,0
+434,20,1663,21,2025-01-08 22:59:41.696000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Investigating,0
+435,1811,815,5,2025-01-24 18:40:42.938000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Closed - False Positive,0
+436,2035,2182,3,2025-01-24 15:50:19.958000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Closed - False Positive,0
+437,15,1106,24,2025-01-09 22:58:26.398000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Investigating,0
+438,715,484,23,2025-01-08 15:22:39.775000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Escalated,0
+439,2081,2393,3,2025-01-25 23:39:02.842000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Critical,Escalated,0
+440,1566,1112,5,2025-01-17 09:26:24.940000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Closed - False Positive,0
+441,2050,2198,24,2025-01-13 13:53:33.536000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Investigating,0
+442,2140,622,8,2025-01-28 08:26:48.232000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Low,Escalated,0
+443,167,12,14,2025-01-13 15:23:34.565000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Escalated,0
+444,203,944,15,2025-01-16 18:14:08.985000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Escalated,0
+445,1222,642,7,2025-01-03 04:11:13.554000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Escalated,0
+446,436,1900,21,2025-01-16 07:56:49.672000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Low,Escalated,0
+447,359,2250,12,2025-01-07 03:52:47.505000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Investigating,0
+448,1441,410,9,2025-01-15 14:48:18.768000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Closed - False Positive,0
+449,2053,1771,1,2025-01-04 03:10:01.083000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Closed - False Positive,0
+450,1150,1614,13,2025-01-14 21:00:12.141000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Investigating,0
+451,1231,1509,21,2025-01-02 21:31:48.476000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Closed - False Positive,0
+452,963,1486,5,2025-01-30 18:13:54.977000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Closed - False Positive,0
+453,2450,409,3,2025-01-18 00:50:21.975000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Low,Investigating,0
+454,367,1631,9,2025-01-07 19:35:56.292000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Low,Investigating,0
+455,2286,254,25,2025-01-15 17:04:01.622000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Closed - False Positive,0
+456,1610,524,12,2025-01-23 18:02:19.318000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Investigating,0
+457,13,1849,5,2025-01-29 03:29:49.931000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Low,Confirmed Incident,0
+458,239,1464,22,2025-01-23 03:58:00.106000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Confirmed Incident,0
+459,361,2182,3,2025-01-12 14:14:23.294000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Closed - False Positive,0
+460,1958,2086,2,2025-01-20 19:09:27.124000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Critical,Confirmed Incident,0
+461,2010,2324,8,2025-01-29 07:53:21.021000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Escalated,0
+462,154,1990,11,2025-01-24 16:16:53.829000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Escalated,0
+463,1578,2463,10,2025-01-08 23:49:34.202000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Investigating,0
+464,296,2277,11,2025-01-28 16:08:46.103000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Closed - False Positive,0
+465,454,1267,12,2025-01-23 23:09:21.676000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Critical,Escalated,0
+466,387,1298,25,2025-01-09 18:41:02.999000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Closed - False Positive,0
+467,306,1146,1,2025-01-10 08:06:44.451000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Low,Closed - False Positive,0
+468,513,2303,23,2025-01-21 19:04:42.207000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Confirmed Incident,0
+469,1077,139,21,2025-01-20 16:34:32.112000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Escalated,0
+470,1952,1871,16,2025-01-24 18:58:32.191000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Low,Investigating,0
+471,296,1811,20,2025-01-21 19:20:02.719000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Critical,Closed - False Positive,0
+472,1722,207,11,2025-01-30 23:38:35.580000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Investigating,0
+473,930,849,5,2025-01-08 08:03:50.603000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Critical,Closed - False Positive,0
+474,743,2121,24,2025-01-28 20:26:03.392000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Critical,Closed - False Positive,0
+475,804,822,2,2025-01-15 05:37:53.613000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Critical,Investigating,0
+476,1049,2372,10,2025-01-23 09:16:32.247000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Closed - False Positive,0
+477,1650,578,12,2025-01-06 13:49:39.692000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Investigating,0
+478,546,1377,17,2025-01-01 13:14:42.261000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Investigating,1
+479,285,2016,7,2025-01-06 20:31:35.894000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Critical,Confirmed Incident,0
+480,1177,772,10,2025-01-12 15:24:04.150000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Confirmed Incident,0
+481,115,331,25,2025-01-28 05:48:56.842000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Low,Investigating,0
+482,139,2121,24,2025-01-01 05:12:19.285000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Escalated,0
+483,250,2033,3,2025-01-12 07:40:05.495000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Critical,Escalated,1
+484,1808,56,12,2025-01-22 16:49:58.156000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Low,Investigating,0
+485,754,504,6,2025-01-28 20:43:50.059000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Investigating,0
+486,198,2480,9,2025-01-07 02:09:44.551000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Critical,Investigating,0
+487,357,1939,1,2025-01-30 19:15:04.668000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Investigating,0
+488,146,2283,10,2025-01-15 18:50:47.292000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Critical,Closed - False Positive,0
+489,26,2162,15,2025-01-09 08:05:06.342000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,High,Escalated,0
+490,1674,769,23,2025-01-14 18:50:10.239000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Confirmed Incident,0
+491,1697,560,5,2025-01-24 03:12:47.135000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Closed - False Positive,0
+492,596,1931,21,2025-01-30 18:54:32.045000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Closed - False Positive,0
+493,730,910,2,2025-01-02 15:40:03.052000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Closed - False Positive,0
+494,365,1923,25,2025-01-12 22:13:40.696000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Critical,Closed - False Positive,0
+495,792,1639,7,2025-01-21 09:47:30.019000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Investigating,0
+496,288,1841,13,2025-01-23 15:36:50.283000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Critical,Escalated,0
+497,747,2095,10,2025-01-17 11:28:35.699000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Escalated,0
+498,816,1743,20,2025-01-01 06:16:22.305000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Confirmed Incident,0
+499,1685,1705,10,2025-01-03 16:55:11.938000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Investigating,0
+500,449,2116,19,2025-01-15 17:38:04.812000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Investigating,0
+501,612,2491,2,2025-01-19 05:15:15.191000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Investigating,0
+502,1409,437,7,2025-01-04 22:47:57.685000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Escalated,0
+503,2126,1890,13,2025-01-15 08:14:33.074000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Investigating,0
+504,74,1711,22,2025-01-22 22:08:03.236000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Investigating,0
+505,1517,541,15,2025-01-17 16:53:10.985000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Critical,Investigating,0
+506,317,1115,8,2025-01-02 10:54:11.940000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Investigating,0
+507,342,352,10,2025-01-01 18:35:21.281000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Low,Closed - False Positive,0
+508,1151,947,4,2025-01-05 06:16:40.289000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Closed - False Positive,0
+509,400,698,15,2025-01-06 07:38:39.073000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Closed - False Positive,0
+510,1184,2033,3,2025-01-22 16:52:12.690000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Investigating,0
+511,714,429,4,2025-01-28 18:25:26.747000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Closed - False Positive,0
+512,172,611,7,2025-01-29 02:38:02.154000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Closed - False Positive,0
+513,1141,497,7,2025-01-24 02:01:36.536000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Investigating,0
+514,372,2492,25,2025-01-22 06:40:14.139000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Closed - False Positive,0
+515,2376,1385,19,2025-01-28 22:04:27.340000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Closed - False Positive,0
+516,449,2013,9,2025-01-31 00:17:15.312000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Escalated,0
+517,1765,896,2,2025-01-03 16:08:53.785000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Investigating,0
+518,239,655,4,2025-01-10 02:29:40.038000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Closed - False Positive,0
+519,1572,1449,25,2025-01-09 14:53:41.511000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Confirmed Incident,0
+520,1814,1118,12,2025-01-28 00:32:36.845000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Closed - False Positive,0
+521,1119,542,20,2025-01-28 06:36:24.394000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Low,Closed - False Positive,0
+522,192,1997,20,2025-01-16 16:56:15.337000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Closed - False Positive,0
+523,2395,505,8,2025-01-23 04:19:56.851000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Escalated,0
+524,1144,57,15,2025-01-29 13:52:32.637000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Critical,Closed - False Positive,0
+525,1609,561,9,2025-01-07 00:42:39.241000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Escalated,0
+526,361,2454,12,2025-01-29 16:04:45.663000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Closed - False Positive,0
+527,2221,1066,11,2025-01-29 20:41:24.770000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Low,Closed - False Positive,0
+528,175,180,10,2025-01-29 16:07:51.756000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Investigating,0
+529,636,2335,7,2025-01-04 02:11:28.139000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Confirmed Incident,0
+530,2037,848,1,2025-01-14 15:19:13.745000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Confirmed Incident,0
+531,2110,686,4,2025-01-03 23:11:04.588000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Escalated,0
+532,1392,2319,15,2025-01-27 04:12:11.963000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Investigating,0
+533,419,534,23,2025-01-27 18:34:33.152000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Investigating,0
+534,354,2350,6,2025-01-29 12:12:58.133000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Low,Investigating,0
+535,2279,1791,2,2025-01-09 20:48:42.005000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Closed - False Positive,0
+536,2178,87,22,2025-01-22 19:55:12.782000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Escalated,0
+537,677,1879,21,2025-01-01 20:55:21.128000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Escalated,0
+538,106,17,21,2025-01-05 17:08:34.665000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Closed - False Positive,0
+539,1303,1341,19,2025-01-11 13:20:37.003000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Critical,Closed - False Positive,0
+540,306,2019,8,2025-01-14 18:24:53.914000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Low,Closed - False Positive,0
+541,420,1542,12,2025-01-13 22:37:45.580000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Closed - False Positive,0
+542,1507,674,1,2025-01-15 21:40:57.653000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Closed - False Positive,0
+543,688,1216,13,2025-01-23 19:28:40.611000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Closed - False Positive,0
+544,2321,543,2,2025-01-15 22:26:07.167000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Escalated,0
+545,239,967,20,2025-01-29 08:43:33.681000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Investigating,0
+546,242,1208,12,2025-01-13 16:59:12.972000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Low,Closed - False Positive,0
+547,1562,1425,23,2025-01-21 00:22:58.488000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Escalated,0
+548,76,2281,17,2025-01-03 22:58:46.300000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Closed - False Positive,0
+549,159,2120,22,2025-01-25 00:38:05.714000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Investigating,0
+550,296,2277,11,2025-01-23 13:24:35.266000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Escalated,0
+551,645,1715,1,2025-01-30 15:34:56.338000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Investigating,0
+552,2114,1065,1,2025-01-01 12:52:14.079000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Closed - False Positive,0
+553,449,298,20,2025-01-02 10:46:17.810000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,High,Investigating,0
+554,81,1539,8,2025-01-23 07:11:36.494000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Investigating,0
+555,1360,2375,8,2025-01-24 06:29:45.596000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Closed - False Positive,0
+556,387,1298,25,2025-01-23 22:50:11.785000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Escalated,0
+557,1686,823,9,2025-01-11 14:53:52.603000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Critical,Investigating,0
+558,41,2007,4,2025-01-06 12:12:16.126000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Closed - False Positive,0
+559,2007,343,10,2025-01-23 16:16:48.518000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Closed - False Positive,0
+560,90,2366,10,2025-01-05 16:48:24.303000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Investigating,0
+561,285,2016,7,2025-01-22 03:54:50.094000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Critical,Closed - False Positive,0
+562,359,803,8,2025-01-29 01:34:34.516000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Investigating,0
+563,335,2165,8,2025-01-22 01:08:05.098000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Escalated,0
+564,296,699,3,2025-01-19 23:41:11.771000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Low,Escalated,0
+565,699,1493,12,2025-01-06 01:16:34.873000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Critical,Escalated,0
+566,1775,1508,10,2025-01-24 14:35:57.630000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Confirmed Incident,0
+567,2434,1709,10,2025-01-07 09:36:33.295000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Investigating,0
+568,1022,472,10,2025-01-06 08:32:08.553000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Critical,Escalated,0
+569,457,200,24,2025-01-02 13:58:54.992000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Confirmed Incident,0
+570,506,68,13,2025-01-01 19:00:29.026000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Low,Investigating,0
+571,1340,352,10,2025-01-08 10:17:56.367000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Confirmed Incident,0
+572,1925,1094,5,2025-01-29 13:45:52.246000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Confirmed Incident,0
+573,1468,1426,18,2025-01-30 07:23:47.324000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Closed - False Positive,0
+574,1748,939,18,2025-01-02 07:12:31.186000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Investigating,0
+575,536,1675,19,2025-01-07 17:45:46.991000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Critical,Investigating,0
+576,1459,413,13,2025-01-13 20:08:01.572000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Investigating,0
+577,2129,1295,7,2025-01-07 23:49:11.457000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Closed - False Positive,0
+578,2112,985,24,2025-01-09 19:30:55.298000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,High,Escalated,1
+579,20,96,24,2025-01-30 22:36:28.706000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Closed - False Positive,0
+580,1938,822,2,2025-01-20 17:58:47.636000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Critical,Confirmed Incident,0
+581,1783,1330,23,2025-01-29 00:06:27.987000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Critical,Closed - False Positive,0
+582,6,1910,10,2025-01-28 16:48:16.130000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Critical,Escalated,0
+583,1093,820,22,2025-01-11 17:39:12.678000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,High,Confirmed Incident,0
+584,254,949,21,2025-01-29 16:59:20.598000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Critical,Investigating,0
+585,1298,1352,8,2025-01-15 23:59:09.978000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Low,Closed - False Positive,0
+586,536,531,11,2025-01-23 16:06:02.719000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Closed - False Positive,0
+587,61,313,6,2025-01-06 14:14:45.834000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Escalated,0
+588,2204,2411,24,2025-01-09 03:26:35.837000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Critical,Escalated,0
+589,495,1644,12,2025-01-27 02:05:51.979000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Critical,Investigating,0
+590,1589,301,23,2025-01-14 11:39:51.199000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Investigating,0
+591,536,531,11,2025-01-16 20:54:12.112000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Low,Closed - False Positive,0
+592,1240,872,21,2025-01-08 20:27:25.485000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Confirmed Incident,0
+593,2306,1187,11,2025-01-30 07:30:14.794000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Investigating,0
+594,572,1847,17,2025-01-13 07:15:00.497000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Investigating,0
+595,20,96,24,2025-01-07 23:27:39.446000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Closed - False Positive,0
+596,289,526,19,2025-01-20 22:18:38.363000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Closed - False Positive,0
+597,2228,2302,19,2025-01-26 11:21:05.295000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Investigating,0
+598,1001,396,16,2025-01-30 10:58:24.795000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Closed - False Positive,0
+599,702,2163,11,2025-01-24 15:06:35.964000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Closed - False Positive,0
+600,2208,1856,2,2025-01-23 04:55:13.765000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Critical,Investigating,0
+601,374,565,1,2025-01-28 17:57:14.050000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Closed - False Positive,0
+602,2013,740,8,2025-01-17 14:48:11.430000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Investigating,1
+603,2371,368,16,2025-01-02 14:30:09.439000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Investigating,0
+604,1417,1726,18,2025-01-08 04:42:32.946000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Escalated,0
+605,1992,740,8,2025-01-01 08:02:13.998000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Closed - False Positive,0
+606,2046,2364,16,2025-01-21 23:08:35.510000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Investigating,0
+607,226,883,25,2025-01-13 06:02:02.381000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Escalated,0
+608,335,2165,8,2025-01-07 07:51:39.314000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Escalated,0
+609,1214,1708,16,2025-01-21 08:21:04.185000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Confirmed Incident,1
+610,222,2278,15,2025-01-24 09:37:30.124000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Closed - False Positive,0
+611,1720,2086,2,2025-01-20 17:33:49.094000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Critical,Confirmed Incident,0
+612,1304,1120,4,2025-01-18 01:51:11.074000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Critical,Closed - False Positive,0
+613,239,445,24,2025-01-09 05:05:04.574000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Low,Escalated,0
+614,116,423,6,2025-01-21 17:32:20.532000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Escalated,0
+615,1806,2175,14,2025-01-29 18:36:50.923000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,0
+616,2244,2203,7,2025-01-13 18:54:38.931000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Closed - False Positive,0
+617,748,317,13,2025-01-02 15:37:50.589000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Investigating,0
+618,1489,1060,14,2025-01-27 06:44:34.563000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Escalated,1
+619,487,479,1,2025-01-20 13:48:33.038000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Investigating,0
+620,64,837,20,2025-01-07 09:06:52.543000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Closed - False Positive,0
+621,709,787,24,2025-01-13 18:58:56.581000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Escalated,0
+622,2043,73,20,2025-01-20 09:15:49.102000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Investigating,0
+623,1951,667,5,2025-01-01 12:53:19.851000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Confirmed Incident,0
+624,67,530,6,2025-01-27 16:58:56.203000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Closed - False Positive,0
+625,236,1933,22,2025-01-15 09:13:59.376000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Low,Confirmed Incident,0
+626,1153,2478,14,2025-01-28 16:24:54.143000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Low,Closed - False Positive,0
+627,1414,1350,9,2025-01-27 21:04:23.637000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Closed - False Positive,0
+628,205,263,8,2025-01-21 08:18:11.987000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Investigating,0
+629,533,630,15,2025-01-01 18:29:12.811000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Critical,Investigating,0
+630,1256,2354,1,2025-01-02 16:48:19.650000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Critical,Closed - False Positive,0
+631,487,479,1,2025-01-17 20:35:09.029000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Critical,Closed - False Positive,0
+632,1795,1570,14,2025-01-15 18:16:23.619000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Investigating,0
+633,208,2255,14,2025-01-16 23:02:43.233000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Low,Closed - False Positive,0
+634,596,2195,2,2025-01-30 17:37:18.157000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Confirmed Incident,0
+635,1959,2273,8,2025-01-01 08:17:00.345000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Low,Closed - False Positive,0
+636,218,1715,1,2025-01-24 14:36:15.461000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Low,Escalated,0
+637,114,936,5,2025-01-23 00:04:02.873000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Closed - False Positive,1
+638,1248,2285,17,2025-01-03 03:00:25.080000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Investigating,0
+639,2208,1223,10,2025-01-15 12:16:52.500000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Critical,Investigating,0
+640,1223,1776,22,2025-01-31 06:57:16.745000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Low,Investigating,1
+641,1722,2187,20,2025-01-02 05:50:35.701000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Escalated,0
+642,2294,1737,11,2025-01-24 16:43:27.764000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Investigating,0
+643,1221,1697,18,2025-01-01 21:05:33.581000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Escalated,0
+644,503,99,8,2025-01-15 22:38:34.590000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Confirmed Incident,0
+645,944,55,10,2025-01-17 13:30:25.764000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Critical,Confirmed Incident,0
+646,620,398,21,2025-01-02 19:04:02.963000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Low,Closed - False Positive,0
+647,1799,2491,2,2025-01-23 16:26:22.201000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Critical,Escalated,0
+648,2111,1553,11,2025-01-06 17:11:23.777000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Low,Closed - False Positive,0
+649,748,317,13,2025-01-09 15:33:03.678000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Low,Closed - False Positive,0
+650,86,995,11,2025-01-20 20:33:26.682000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Escalated,0
+651,1160,647,11,2025-01-10 01:11:31.830000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Closed - False Positive,0
+652,578,1208,12,2025-01-01 19:49:07.496000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,High,Closed - False Positive,0
+653,348,907,2,2025-01-29 18:12:35.313000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Investigating,0
+654,91,1989,24,2025-01-11 09:44:51.331000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Investigating,0
+655,419,1700,2,2025-01-30 22:09:48.873000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Investigating,0
+656,1154,1052,18,2025-01-15 08:20:11.982000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Escalated,0
+657,1680,538,13,2025-01-06 14:00:42.399000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Confirmed Incident,0
+658,714,1146,1,2025-01-15 18:42:40.033000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Closed - False Positive,0
+659,134,677,7,2025-01-13 12:31:32.806000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,High,Confirmed Incident,0
+660,65,1313,12,2025-01-30 01:19:47.683000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Critical,Escalated,0
+661,495,1644,12,2025-01-29 00:41:14.196000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Low,Closed - False Positive,0
+662,719,860,1,2025-01-15 13:15:12.998000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Confirmed Incident,0
+663,726,2099,17,2025-01-19 17:46:04.951000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Confirmed Incident,1
+664,759,1536,19,2025-01-02 09:23:59.173000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Medium,Closed - False Positive,0
+665,365,1923,25,2025-01-08 08:59:58.120000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Closed - False Positive,0
+666,295,2214,16,2025-01-28 14:43:33.729000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Closed - False Positive,0
+667,1790,1999,14,2025-01-27 08:07:35.164000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Escalated,0
+668,2102,245,21,2025-01-17 18:09:29.083000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Escalated,0
+669,1292,159,11,2025-01-23 16:07:23.092000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Closed - False Positive,0
+670,226,2423,11,2025-01-17 18:39:44.115000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Investigating,0
+671,1771,2459,3,2025-01-21 22:25:23.294000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Critical,Escalated,0
+672,394,478,9,2025-01-10 09:03:49.939000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Critical,Investigating,0
+673,1533,1680,21,2025-01-03 10:50:11.277000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Closed - False Positive,0
+674,1132,1462,16,2025-01-09 17:36:39.704000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Closed - False Positive,0
+675,2205,294,21,2025-01-16 16:34:24.883000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Escalated,0
+676,313,1360,3,2025-01-22 06:53:28.521000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Investigating,0
+677,1917,1389,2,2025-01-17 18:25:55.545000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Investigating,0
+678,2425,955,23,2025-01-11 23:54:13.247000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Escalated,0
+679,1231,985,24,2025-01-09 20:54:29.727000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Escalated,0
+680,374,1680,21,2025-01-21 22:04:33.960000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Escalated,0
+681,1114,619,9,2025-01-06 13:31:14.220000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Closed - False Positive,0
+682,815,1933,22,2025-01-16 17:33:45.300000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Escalated,0
+683,374,1680,21,2025-01-27 14:57:21.566000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Medium,Escalated,0
+684,2099,1365,7,2025-01-29 00:28:37.962000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Investigating,0
+685,1874,246,24,2025-01-26 14:10:48.595000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Escalated,0
+686,1536,839,25,2025-01-04 05:42:14.721000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Critical,Investigating,0
+687,354,2350,6,2025-01-10 18:00:24.743000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Critical,Investigating,0
+688,619,643,5,2025-01-14 18:37:29.200000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Investigating,0
+689,1527,2208,9,2025-01-30 13:34:48.821000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Investigating,0
+690,1691,1351,21,2025-01-16 22:30:40.531000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Medium,Closed - False Positive,1
+691,218,1715,1,2025-01-15 06:03:13.302000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Escalated,0
+692,400,698,15,2025-01-08 21:27:41.329000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Investigating,0
+693,2045,1761,17,2025-01-05 03:37:09.131000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Escalated,0
+694,715,32,24,2025-01-07 00:54:52.915000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Low,Closed - False Positive,0
+695,387,1298,25,2025-01-23 16:31:03.229000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Critical,Investigating,0
+696,1734,1772,2,2025-01-20 22:55:34.970000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Critical,Investigating,0
+697,420,1542,12,2025-01-14 18:12:18.807000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Investigating,0
+698,2070,719,6,2025-01-08 11:21:57.459000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Investigating,0
+699,1832,764,2,2025-01-14 17:58:56.150000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,High,Closed - False Positive,0
+700,38,490,21,2025-01-30 16:56:13.050000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Escalated,0
+701,788,545,1,2025-01-07 22:14:49.577000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Closed - False Positive,0
+702,130,15,15,2025-01-30 06:13:23.063000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Confirmed Incident,1
+703,361,2182,3,2025-01-25 00:34:43.996000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Investigating,0
+704,1076,478,9,2025-01-13 19:13:56.551000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Confirmed Incident,0
+705,185,1679,1,2025-01-24 05:06:25.051000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Closed - False Positive,0
+706,1718,1702,10,2025-01-29 13:24:20.423000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Critical,Confirmed Incident,0
+707,770,2231,19,2025-01-27 06:25:55.100000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Escalated,0
+708,968,268,20,2025-01-28 05:30:17.431000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Low,Investigating,0
+709,359,1663,21,2025-01-21 14:11:59.898000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Investigating,0
+710,782,1753,1,2025-01-15 14:35:19.639000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Low,Closed - False Positive,0
+711,61,734,20,2025-01-07 08:11:42.031000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Closed - False Positive,0
+712,1274,632,11,2025-01-22 16:05:39.449000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,0
+713,2405,1828,24,2025-01-10 19:17:52.693000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Escalated,0
+714,33,2347,12,2025-01-03 21:44:13.694000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Investigating,0
+715,387,1673,24,2025-01-10 09:01:34.701000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Investigating,0
+716,78,894,23,2025-01-15 23:42:49.639000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Medium,Escalated,0
+717,292,199,18,2025-01-29 05:45:01.045000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Escalated,0
+718,709,1880,6,2025-01-08 09:33:47.365000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Low,Closed - False Positive,0
+719,1623,357,15,2025-01-08 09:07:46.019000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Low,Closed - False Positive,0
+720,1005,1879,21,2025-01-30 21:43:21.078000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Closed - False Positive,0
+721,2445,707,10,2025-01-29 20:27:23.173000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Investigating,0
+722,696,2060,23,2025-01-08 20:46:58.615000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Closed - False Positive,0
+723,770,2231,19,2025-01-09 17:45:25.897000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Critical,Escalated,0
+724,97,1254,8,2025-01-13 03:43:26.505000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Low,Escalated,0
+725,136,710,9,2025-01-01 08:41:10.004000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Critical,Closed - False Positive,0
+726,2173,954,24,2025-01-01 21:43:19.365000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Closed - False Positive,0
+727,1447,265,22,2025-01-07 17:48:01.699000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Low,Investigating,0
+728,657,719,6,2025-01-12 01:36:41.217000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Closed - False Positive,0
+729,1556,1889,14,2025-01-25 23:17:58.719000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Closed - False Positive,0
+730,1098,1325,14,2025-01-06 19:57:38.897000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Closed - False Positive,0
+731,254,562,21,2025-01-27 19:16:27.418000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Low,Closed - False Positive,0
+732,1400,1307,11,2025-01-19 23:08:54.370000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Escalated,0
+733,995,1711,22,2025-01-23 02:53:42.526000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Critical,Closed - False Positive,0
+734,1820,1997,20,2025-01-08 14:51:14.934000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Investigating,0
+735,348,2152,7,2025-01-16 01:17:11.819000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Low,Investigating,0
+736,35,7,11,2025-01-27 16:12:57.186000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Escalated,0
+737,2149,1401,5,2025-01-06 05:55:09.869000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Escalated,1
+738,164,1081,18,2025-01-12 20:45:02.223000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Investigating,0
+739,1912,2337,12,2025-01-15 23:24:30.146000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Critical,Escalated,0
+740,771,2108,7,2025-01-14 16:55:45.623000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Critical,Investigating,0
+741,285,148,7,2025-01-06 03:55:35.015000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Closed - False Positive,0
+742,185,2090,24,2025-01-08 21:17:35.389000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Closed - False Positive,0
+743,154,1990,11,2025-01-07 23:23:19.215000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Escalated,0
+744,603,763,1,2025-01-29 15:21:34.821000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Escalated,0
+745,1682,506,1,2025-01-08 22:40:33.186000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Medium,Confirmed Incident,0
+746,90,1861,12,2025-01-01 18:00:50.852000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Investigating,0
+747,6,2175,14,2025-01-14 14:02:18.053000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Low,Closed - False Positive,0
+748,449,97,9,2025-01-10 18:34:49.200000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Closed - False Positive,0
+749,407,1536,19,2025-01-08 15:56:03.023000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Closed - False Positive,0
+750,134,1817,6,2025-01-16 08:20:25.178000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Critical,Escalated,0
+751,2483,126,16,2025-01-03 10:16:58.943000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Critical,Escalated,1
+752,1059,771,16,2025-01-04 09:31:11.364000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,High,Escalated,0
+753,602,2109,7,2025-01-09 07:16:41.480000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Closed - False Positive,0
+754,2294,286,7,2025-01-12 16:22:03.758000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Investigating,0
+755,1533,2405,23,2025-01-23 02:00:57.737000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Investigating,0
+756,748,317,13,2025-01-29 16:51:13.651000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,0
+757,2326,269,22,2025-01-14 17:44:30.221000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Critical,Closed - False Positive,0
+758,2336,1278,19,2025-01-29 23:08:58.582000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Critical,Investigating,0
+759,603,1597,8,2025-01-24 07:01:59.979000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Investigating,0
+760,2068,1951,2,2025-01-13 16:57:17.536000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Closed - False Positive,0
+761,2338,2284,5,2025-01-06 16:54:18.169000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Critical,Closed - False Positive,0
+762,1824,1054,23,2025-01-08 00:32:04.274000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Closed - False Positive,0
+763,883,942,1,2025-01-27 16:22:13.432000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Closed - False Positive,0
+764,113,233,18,2025-01-07 22:30:01.718000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Low,Escalated,0
+765,300,2183,21,2025-01-10 19:28:38.189000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Closed - False Positive,0
+766,788,1843,13,2025-01-24 00:30:20.511000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Critical,Investigating,0
+767,222,416,7,2025-01-01 13:52:25.618000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Critical,Closed - False Positive,0
+768,1629,241,7,2025-01-02 05:02:12.020000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Medium,Closed - False Positive,0
+769,1616,2407,6,2025-01-15 20:22:29.264000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Low,Escalated,0
+770,816,1141,25,2025-01-14 10:26:31.248000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Closed - False Positive,0
+771,2039,314,7,2025-01-11 00:21:49.364000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Closed - False Positive,0
+772,462,1812,11,2025-01-21 21:51:25.161000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Escalated,0
+773,369,1186,16,2025-01-13 18:44:02.328000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Investigating,0
+774,785,996,4,2025-01-11 04:31:29.453000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Investigating,0
+775,765,988,4,2025-01-18 12:03:47.400000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Closed - False Positive,0
+776,1465,1887,17,2025-01-02 13:55:35.150000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Escalated,0
+777,306,1435,23,2025-01-06 17:35:06.098000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Investigating,0
+778,698,1728,20,2025-01-21 11:22:21.445000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Low,Investigating,0
+779,2496,1094,5,2025-01-24 05:56:49.701000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Critical,Investigating,0
+780,206,2018,10,2025-01-22 00:20:25.053000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Investigating,0
+781,2493,218,2,2025-01-08 16:36:10.296000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Confirmed Incident,1
+782,1461,739,6,2025-01-23 16:00:33.205000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Critical,Closed - False Positive,0
+783,2008,484,23,2025-01-21 22:40:13.811000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Investigating,0
+784,1446,2227,16,2025-01-04 17:47:54.354000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Escalated,0
+785,2267,1573,5,2025-01-08 15:36:28.528000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Closed - False Positive,0
+786,313,2105,24,2025-01-08 20:11:00.569000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Closed - False Positive,0
+787,747,1345,9,2025-01-27 19:56:54.545000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Investigating,0
+788,508,636,20,2025-01-13 12:11:36.042000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Confirmed Incident,1
+789,359,2250,12,2025-01-29 21:20:33.609000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Closed - False Positive,0
+790,2176,1467,6,2025-01-01 17:40:57.057000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Critical,Escalated,0
+791,487,479,1,2025-01-09 14:52:34.759000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Critical,Closed - False Positive,0
+792,374,2121,24,2025-01-20 14:35:01.325000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Closed - False Positive,0
+793,81,1385,19,2025-01-24 14:40:40.215000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Investigating,0
+794,1933,1107,14,2025-01-21 13:27:49.356000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Investigating,0
+795,226,2001,18,2025-01-16 23:45:11.041000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Critical,Escalated,0
+796,661,1224,22,2025-01-09 21:30:20.410000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Closed - False Positive,0
+797,436,508,22,2025-01-16 00:41:42.201000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Low,Investigating,0
+798,185,2090,24,2025-01-10 21:46:56.804000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Confirmed Incident,0
+799,696,763,1,2025-01-06 10:19:41.145000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Closed - False Positive,0
+800,2475,2436,13,2025-01-01 16:40:48.653000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Critical,Closed - False Positive,0
+801,2017,53,7,2025-01-18 04:05:43.021000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Confirmed Incident,0
+802,496,2170,16,2025-01-20 16:04:04.411000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Critical,Escalated,0
+803,1176,575,19,2025-01-23 18:36:58.620000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Closed - False Positive,0
+804,405,2293,3,2025-01-03 23:22:36.336000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Investigating,0
+805,669,879,9,2025-01-30 00:07:31.813000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Closed - False Positive,0
+806,313,1106,24,2025-01-16 15:49:34.901000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Critical,Investigating,0
+807,866,266,23,2025-01-14 21:13:22.080000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,High,Investigating,0
+808,114,434,7,2025-01-20 05:15:29.825000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Escalated,0
+809,205,263,8,2025-01-17 02:13:38.289000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Closed - False Positive,0
+810,594,899,14,2025-01-29 15:21:31.154000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Closed - False Positive,0
+811,98,2398,4,2025-01-06 12:45:00.189000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Investigating,0
+812,2121,2180,8,2025-01-05 03:00:15.440000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,High,Confirmed Incident,0
+813,1494,648,25,2025-01-23 11:05:24.354000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Investigating,0
+814,183,529,20,2025-01-15 02:55:42.914000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Low,Escalated,0
+815,1375,673,14,2025-01-05 17:07:47.270000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Critical,Closed - False Positive,0
+816,1053,1839,24,2025-01-03 14:17:14.828000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Closed - False Positive,0
+817,2179,108,2,2025-01-28 22:21:30.312000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Critical,Investigating,0
+818,617,1184,23,2025-01-27 15:12:01.232000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Low,Closed - False Positive,0
+819,903,1626,5,2025-01-15 10:51:04.727000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Low,Closed - False Positive,0
+820,359,426,23,2025-01-11 01:17:18.345000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Low,Closed - False Positive,0
+821,52,2451,4,2025-01-16 19:04:10.913000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Confirmed Incident,1
+822,924,2102,22,2025-01-02 19:21:17.473000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Confirmed Incident,0
+823,467,2080,4,2025-01-22 21:04:24.530000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Closed - False Positive,0
+824,2342,138,20,2025-01-21 03:23:10.976000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Investigating,1
+825,399,450,25,2025-01-14 16:09:17.470000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Closed - False Positive,0
+826,1143,1535,6,2025-01-29 12:24:27.437000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Critical,Closed - False Positive,0
+827,2467,1825,6,2025-01-01 09:34:10.111000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Critical,Investigating,0
+828,9,190,23,2025-01-18 04:35:35.915000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Escalated,1
+829,697,273,13,2025-01-24 22:00:53.040000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Critical,Investigating,1
+830,600,2403,9,2025-01-13 17:38:45.728000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Low,Confirmed Incident,0
+831,1499,441,20,2025-01-20 12:58:20.228000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Low,Investigating,0
+832,363,1929,25,2025-01-06 08:38:07.014000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Critical,Closed - False Positive,0
+833,1409,468,1,2025-01-02 23:33:00.744000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Investigating,0
+834,1541,1052,18,2025-01-24 00:02:14.662000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Low,Closed - False Positive,0
+835,61,896,2,2025-01-09 02:13:31.342000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Low,Closed - False Positive,0
+836,175,545,1,2025-01-20 15:30:14.023000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Confirmed Incident,0
+837,1695,7,11,2025-01-22 16:37:50.773000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Low,Closed - False Positive,0
+838,579,1711,22,2025-01-18 18:39:25.550000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Escalated,0
+839,347,2143,11,2025-01-29 20:54:00.275000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Critical,Investigating,0
+840,1428,2132,8,2025-01-07 08:19:50.046000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Escalated,0
+841,1641,1357,25,2025-01-27 18:17:25.250000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Confirmed Incident,0
+842,1372,919,15,2025-01-22 23:16:17.361000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Low,Closed - False Positive,0
+843,734,1043,25,2025-01-15 14:06:11.463000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Closed - False Positive,0
+844,443,1167,9,2025-01-28 21:42:07.928000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Critical,Investigating,0
+845,917,828,3,2025-01-04 20:22:08.401000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Medium,Investigating,1
+846,2185,1896,14,2025-01-30 19:06:56.046000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Closed - False Positive,0
+847,2450,1024,14,2025-01-04 12:46:03.085000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Investigating,0
+848,1691,2500,18,2025-01-19 03:24:31.384000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Closed - False Positive,0
+849,1617,1890,13,2025-01-30 22:09:07.801000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Low,Escalated,0
+850,1691,2331,25,2025-01-16 16:57:57.686000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Medium,Escalated,0
+851,596,2461,12,2025-01-27 02:30:14.295000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Critical,Closed - False Positive,0
+852,904,1342,20,2025-01-29 18:18:38.664000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Low,Investigating,0
+853,677,1970,13,2025-01-24 00:03:23.068000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Low,Escalated,0
+854,89,2338,5,2025-01-02 17:46:14.467000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Closed - False Positive,0
+855,1813,1093,11,2025-01-16 20:07:43.807000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,High,Escalated,0
+856,1649,1764,22,2025-01-16 23:58:21.611000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Low,Confirmed Incident,0
+857,1103,862,10,2025-01-04 00:09:35.025000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Low,Investigating,0
+858,1438,1188,11,2025-01-10 14:10:58.383000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Closed - False Positive,0
+859,203,1827,8,2025-01-30 00:31:51.303000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Closed - False Positive,0
+860,894,1121,18,2025-01-23 02:06:41.183000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,High,Closed - False Positive,0
+861,1070,286,7,2025-01-26 18:15:48.439000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Low,Investigating,0
+862,1435,1742,20,2025-01-09 06:15:45.792000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Medium,Investigating,1
+863,446,1671,7,2025-01-23 23:56:47.896000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Critical,Closed - False Positive,0
+864,1362,703,18,2025-01-15 15:23:17.546000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,0
+865,1428,2132,8,2025-01-25 00:30:46.411000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Confirmed Incident,0
+866,1313,1996,25,2025-01-16 13:13:40.416000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Investigating,0
+867,125,1644,12,2025-01-27 16:03:48.960000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Medium,Confirmed Incident,0
+868,1922,2349,1,2025-01-19 02:07:11.560000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Critical,Confirmed Incident,0
+869,2469,974,7,2025-01-16 01:31:57.788000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,High,Investigating,0
+870,1177,860,1,2025-01-19 16:31:40.033000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Investigating,0
+871,89,409,3,2025-01-30 20:19:49.423000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Critical,Investigating,0
+872,677,862,10,2025-01-08 10:39:02.952000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Closed - False Positive,0
+873,677,2231,19,2025-01-08 13:31:42.934000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Investigating,0
+874,636,2335,7,2025-01-14 00:25:41.882000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,High,Closed - False Positive,0
+875,754,504,6,2025-01-03 17:03:39.142000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Low,Investigating,0
+876,42,867,25,2025-01-21 08:38:00.896000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Investigating,0
+877,506,68,13,2025-01-18 00:58:39.879000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Investigating,0
+878,1869,2401,11,2025-01-05 00:04:32.629000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Closed - False Positive,0
+879,649,1931,21,2025-01-20 23:13:29.104000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Low,Closed - False Positive,0
+880,1350,1292,14,2025-01-10 16:25:03.764000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Low,Investigating,0
+881,1548,68,13,2025-01-23 17:10:42.349000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Low,Investigating,0
+882,1124,760,23,2025-01-21 17:17:47.686000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Low,Investigating,0
+883,2345,332,12,2025-01-15 00:23:02.458000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Closed - False Positive,0
+884,697,925,13,2025-01-03 18:36:04.191000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Investigating,0
+885,1142,881,24,2025-01-15 15:01:58.393000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Critical,Investigating,0
+886,1934,2037,3,2025-01-24 19:04:40.128000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Low,Closed - False Positive,0
+887,222,677,7,2025-01-16 17:49:18.672000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Escalated,0
+888,1751,2467,22,2025-01-01 18:06:06.571000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Medium,Closed - False Positive,0
+889,1691,137,21,2025-01-20 11:39:33.591000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,Medium,Escalated,1
+890,1382,463,9,2025-01-16 00:53:02.267000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Closed - False Positive,0
+891,1310,7,11,2025-01-08 16:37:07.651000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Confirmed Incident,0
+892,863,235,23,2025-01-02 21:45:22.133000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Closed - False Positive,0
+893,395,2371,11,2025-01-20 18:16:14.973000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,High,Closed - False Positive,0
+894,754,504,6,2025-01-28 08:04:29.765000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Investigating,0
+895,310,2394,17,2025-01-13 08:32:02.586000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Escalated,0
+896,2316,449,9,2025-01-01 22:49:16.350000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Critical,Escalated,0
+897,2211,2369,25,2025-01-21 18:23:06.760000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Critical,Escalated,0
+898,782,454,21,2025-01-21 04:33:34.569000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Confirmed Incident,1
+899,595,1071,8,2025-01-22 03:41:28.292000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Investigating,0
+900,74,1710,13,2025-01-10 20:57:55.664000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Closed - False Positive,0
+901,758,1126,5,2025-01-24 01:31:43.639000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Low,Investigating,0
+902,289,483,10,2025-01-23 16:22:44.119000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Closed - False Positive,0
+903,1983,2064,24,2025-01-04 04:20:55.230000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Investigating,0
+904,347,692,15,2025-01-20 08:35:14.330000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Confirmed Incident,0
+905,1117,2187,20,2025-01-30 18:38:22.035000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Medium,Closed - False Positive,0
+906,375,555,22,2025-01-04 01:25:41.279000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Investigating,0
+907,1353,373,19,2025-01-09 14:38:22.255000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Escalated,0
+908,27,54,18,2025-01-14 16:41:54.017000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Escalated,1
+909,1583,876,9,2025-01-10 11:10:33.939000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Closed - False Positive,0
+910,1923,1454,1,2025-01-15 10:57:22.259000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Closed - False Positive,0
+911,289,2498,6,2025-01-08 15:23:25.502000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Confirmed Incident,0
+912,245,1432,19,2025-01-08 10:01:30.750000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Critical,Investigating,0
+913,768,1358,22,2025-01-21 03:11:48.939000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Low,Confirmed Incident,0
+914,812,351,14,2025-01-29 13:18:38.479000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Critical,Investigating,0
+915,495,1644,12,2025-01-23 19:25:12.805000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,High,Closed - False Positive,0
+916,457,2257,17,2025-01-15 17:49:52.675000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Low,Investigating,0
+917,645,1989,24,2025-01-10 13:58:36.828000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Closed - False Positive,0
+918,359,208,13,2025-01-06 22:37:31.935000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Closed - False Positive,0
+919,185,168,1,2025-01-01 23:27:30.922000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Critical,Closed - False Positive,0
+920,298,2133,13,2025-01-13 18:29:18.845000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Investigating,0
+921,218,1715,1,2025-01-20 14:32:32.687000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Critical,Investigating,0
+922,1747,971,21,2025-01-02 22:20:42.666000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Medium,Investigating,0
+923,1948,2182,3,2025-01-08 00:24:46.050000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,High,Investigating,0
+924,1335,139,21,2025-01-15 19:31:06.472000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Investigating,0
+925,770,2040,19,2025-01-17 22:05:06.352000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Medium,Escalated,0
+926,2170,1654,15,2025-01-20 07:31:54.356000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Confirmed Incident,0
+927,2010,942,1,2025-01-17 22:32:43.459000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,High,Investigating,0
+928,1624,10,5,2025-01-15 08:35:43.046000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Investigating,0
+929,206,2018,10,2025-01-23 15:45:33.449000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Closed - False Positive,0
+930,495,1644,12,2025-01-16 00:17:22.597000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,High,Confirmed Incident,0
+931,532,1678,25,2025-01-10 00:26:01.196000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Medium,Confirmed Incident,0
+932,2269,1746,2,2025-01-21 16:49:49.835000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Closed - False Positive,0
+933,503,2435,4,2025-01-03 20:52:01.945000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Investigating,0
+934,266,754,11,2025-01-09 10:58:16.488000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Medium,Closed - False Positive,0
+935,206,736,22,2025-01-20 18:11:54.593000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Investigating,0
+936,1302,815,5,2025-01-03 10:51:47.851000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,High,Closed - False Positive,0
+937,89,901,17,2025-01-28 00:03:31.651000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Investigating,0
+938,1735,1805,22,2025-01-30 05:05:50.912000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Medium,Investigating,0
+939,97,1254,8,2025-01-28 23:03:04.213000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Closed - False Positive,0
+940,68,622,8,2025-01-15 23:24:13.597000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Investigating,0
+941,157,1907,25,2025-01-01 17:40:30.862000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Medium,Investigating,0
+942,1551,583,25,2025-01-10 09:29:44.036000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Critical,Investigating,0
+943,833,15,15,2025-01-20 09:04:31.170000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Critical,Closed - False Positive,0
+944,363,2350,6,2025-01-08 08:54:48.559000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,High,Investigating,0
+945,457,1939,1,2025-01-10 09:51:58.145000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,Critical,Investigating,0
+946,368,228,14,2025-01-26 20:03:03.756000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,High,Escalated,0
+947,1538,778,17,2025-01-13 07:54:00.940000+00:00,T1110,Credential Access,Automated Brute-Force Login Burst Detected,Critical,Confirmed Incident,0
+948,2286,1340,2,2025-01-28 00:45:17.638000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Investigating,0
+949,319,1112,5,2025-01-28 12:53:30.431000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Escalated,0
+950,1966,466,25,2025-01-29 12:43:16.567000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Critical,Escalated,0
+951,72,1762,14,2025-01-13 04:54:38.003000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Medium,Escalated,0
+952,457,829,1,2025-01-02 15:21:31.085000+00:00,T1059.001,Execution,Obfuscated Command-Line Payload Execution,Low,Escalated,0
+953,765,191,4,2025-01-30 16:08:47.907000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Closed - False Positive,1
+954,467,1988,6,2025-01-03 23:43:59.870000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,Critical,Investigating,0
+955,2428,1578,4,2025-01-07 08:38:01.579000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Escalated,0
+956,238,1800,7,2025-01-22 01:42:32.666000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Escalated,0
+957,499,454,21,2025-01-13 15:21:09.607000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Medium,Closed - False Positive,1
+958,644,908,3,2025-01-24 22:13:07.908000+00:00,T1078.004,Initial Access,Concurrent External VPN Sessions Detected,Medium,Escalated,0
+959,223,1781,14,2025-01-23 14:06:52.666000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Medium,Closed - False Positive,0
+960,830,966,1,2025-01-09 14:32:40.316000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,Medium,Closed - False Positive,0
+961,2028,453,23,2025-01-24 21:14:27.721000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Closed - False Positive,0
+962,669,508,22,2025-01-23 00:51:32.710000+00:00,T1078,Privilege Escalation,Anomalous Privileged Session Elevation,Low,Closed - False Positive,0
+963,657,719,6,2025-01-03 10:26:35.318000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Escalated,0
+964,1578,2463,10,2025-01-06 10:23:53.942000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,High,Closed - False Positive,0
+965,2187,1213,6,2025-01-03 11:09:51.102000+00:00,T1078.004,Initial Access,Impossible Travel Geo-Velocity Login,Critical,Escalated,1
+966,89,2338,5,2025-01-08 13:28:02.523000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,High,Investigating,0
+967,1388,1889,14,2025-01-13 17:08:45.936000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,High,Investigating,0
+968,1107,1510,7,2025-01-03 04:20:47.437000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Escalated,0
+969,1571,239,5,2025-01-29 15:27:29.724000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Critical,Closed - False Positive,0
+970,1133,2207,12,2025-01-04 21:22:06.226000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Low,Confirmed Incident,0
+971,496,2181,10,2025-01-02 03:52:24.682000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,High,Escalated,0
+972,487,386,14,2025-01-10 05:46:07.671000+00:00,T1558,Credential Access,Unusual TGT Renewal From Unmanaged Host,High,Confirmed Incident,0
+973,185,2090,24,2025-01-11 17:14:57.600000+00:00,T1021,Lateral Movement,Unusual SMB/WinRM Lateral Execution,Critical,Closed - False Positive,0
+974,2374,1914,14,2025-01-28 23:57:50.696000+00:00,T1071.004,Command and Control,High-Entropy Subdomain Query Burst,Medium,Closed - False Positive,0
+975,1055,807,13,2025-01-06 02:14:33.287000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Closed - False Positive,0
+976,363,112,24,2025-01-01 17:27:29.008000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Escalated,0
+977,421,2275,6,2025-01-24 04:13:41.513000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Confirmed Incident,0
+978,348,907,2,2025-01-03 22:20:10.800000+00:00,T1048,Exfiltration,Sustained Encrypted Archive Upload,High,Closed - False Positive,0
+979,461,2145,19,2025-01-28 17:57:42.234000+00:00,T1021,Lateral Movement,Remote WMI/PsExec Process Creation,Medium,Escalated,0
+980,254,2421,11,2025-01-18 02:13:25.911000+00:00,T1059.001,Execution,Encoded PowerShell Staging Detected,Medium,Escalated,0
+981,585,804,12,2025-01-20 17:06:35.607000+00:00,T1110,Credential Access,Repeated SSH/RDP Credential Stuffing,Low,Closed - False Positive,0
+982,752,1614,13,2025-01-15 00:08:35.272000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Medium,Investigating,0
+983,758,703,18,2025-01-20 14:59:23.849000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Closed - False Positive,0
+984,1380,2195,2,2025-01-30 05:21:29.785000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Confirmed Incident,0
+985,619,2305,24,2025-01-28 17:15:50.641000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,Low,Closed - False Positive,0
+986,1128,950,14,2025-01-25 14:11:58.308000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,Critical,Investigating,0
+987,2163,1712,20,2025-01-20 18:30:14.533000+00:00,T1071.004,Command and Control,Periodic C2 Beaconing Over UDP/53,High,Investigating,0
+988,650,2250,12,2025-01-30 20:45:49.801000+00:00,T1059.001,Execution,Suspicious LOLBin Script Interpreter Launch,High,Closed - False Positive,0
+989,656,1267,12,2025-01-16 02:22:28.762000+00:00,T1078.004,Initial Access,Login From Anomalous Autonomous System,Medium,Closed - False Positive,0
+990,2158,1928,12,2025-01-04 00:52:53.894000+00:00,T1048,Exfiltration,High-Volume Outbound TLS Exfiltration Burst,Medium,Investigating,0
+991,1470,906,5,2025-01-18 08:02:43.050000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,High,Closed - False Positive,1
+992,2048,1209,12,2025-01-04 01:36:52.541000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Confirmed Incident,0
+993,1446,1375,9,2025-01-16 15:03:38.281000+00:00,T1558,Credential Access,Anomalous Kerberos Ticket Granting Activity,Low,Closed - False Positive,0
+994,363,89,25,2025-01-17 14:19:00.710000+00:00,T1078,Privilege Escalation,Suspicious Off-Hours Privileged Token Use,Low,Escalated,0
+995,1657,2452,18,2025-01-01 23:55:55.334000+00:00,T1021,Lateral Movement,Admin Share Enumeration Across Subnet,High,Closed - False Positive,0
+996,815,218,2,2025-01-26 17:00:13.039000+00:00,T1071.004,Command and Control,DNS Tunneling Beaconing Pattern,Low,Investigating,0
+997,1857,434,7,2025-01-28 03:04:22.181000+00:00,T1558,Credential Access,Kerberoasting Service Ticket Spike,Low,Closed - False Positive,0
+998,161,42,2,2025-01-21 04:57:05.410000+00:00,T1110,Credential Access,High-Rate Password Spray Against Auth Endpoint,Low,Closed - False Positive,0
+999,657,719,6,2025-01-28 10:12:18.649000+00:00,T1078,Privilege Escalation,Service Account Interactive Logon Anomaly,High,Investigating,0
+1000,2392,1913,19,2025-01-10 15:28:29.610000+00:00,T1048,Exfiltration,Unusual Egress Transfer to Uncategorized IP,Low,Closed - False Positive,0
