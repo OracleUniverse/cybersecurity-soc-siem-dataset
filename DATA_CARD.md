@@ -53,6 +53,33 @@ This dataset models a realistic enterprise Security Operations Center (SOC) & SI
 
 ---
 
+---
+
+## Verified Engineering, Network Physics, Behavioral Rules, Measurements & Glossary
+
+### What This Dataset Solves
+Multi-stage kill-chain correlation across authentication, network flows, and **EDR** ("Endpoint Detection and Response") alerts; **SIEM** ("Security Information and Event Management") / **SOAR** ("Security Orchestration, Automation, and Response") false-positive storm filtering; and multilingual **UTF-8** ("Unicode Transformation Format — 8-bit") lakehouse benchmarking.
+
+### Verified Engineering, Protocol Physics & Behavioral Rules (`0` Violations)
+* **Relational & Integrity Invariants:** `0` orphan **FK** ("Foreign Key") references across all 6 tables (`100,025` sample rows / `25,000,200` full rows), exact **PK** ("Primary Key") uniqueness, and **SHA-256** ("Secure Hash Algorithm 256-bit") checksums in **ZSTD** ("Zstandard Compression") Parquet.
+* **Network & Protocol Physics:** **ICMP** ("Internet Control Message Protocol") traffic strictly enforces `dst_port = 0` and benign ICMP payloads `<= 1500` bytes; `src_endpoint_id != dst_endpoint_id` (`0` self-loops); `100%` unique `10.x.x.x` endpoint IPs; **RFC-1918** ("Private IPv4 Address Space") and **RFC-5737** ("TEST-NET Documentation IPv4 Space") synthetic IPs only (`~1%` intentional `NULL` sensor drops on `bytes_out`).
+* **IAM & OS Realism:** `mfa_enrolled = 0 => mfa_challenged = 0` (**IAM** = "Identity and Access Management", **MFA** = "Multi-Factor Authentication"); `On Leave` accounts emit `0` benign `Success` logins; **Kerberos** ("Active Directory Internal Ticket Protocol") is strictly internal (`10.x.x.x`), **VPN** ("Virtual Private Network") is strictly external (`198.51.100.x` / `203.0.113.x`), and `geo_anomaly_flag = 0` on internal IPs; valid `asset_role ↔ os_family` pairings (no macOS Domain Controllers or Database Servers).
+* **Behavioral & Zero-Leakage Controls:** Local business-hours + weekday/weekend seasonality, Zipfian noisy-user/host skew, benign false-positive storms mimicking kill chains, and uniform random millisecond **UTC** ("Coordinated Universal Time") timestamps across both classes (`0` timestamp leakage).
+
+### Measured Zero-Leakage Benchmark
+* **Single-Table Only (`edr_soc_alerts`):** **ROC-AUC** ("Receiver Operating Characteristic — Area Under the Curve") = **`0.6101`**, **PR-AUC** ("Precision-Recall Area Under the Curve") = **`0.0670`**, **Precision@100** ("Precision in Top 100 Ranked Alerts") = **`0.08`**
+* **Temporal `±2h` Cross-Table Join (`edr_soc_alerts` + `auth_events` + `network_flows`):** **ROC-AUC** = **`0.9753`**, **PR-AUC** = **`0.4693`**, **Precision@100** = **`0.46`** *(naive `(user_id, endpoint_id)` correlation plateaus near `~0.47` PR-AUC because Stage-2 alerts fire on lateral Jump Hosts / Domain Controllers, rewarding multi-hop **GNN** ("Graph Neural Network") or lateral-flow models).*
+
+### Acronym & Technical Glossary
+* **SOC / SIEM / SOAR:** "Security Operations Center" / "Security Information and Event Management" / "Security Orchestration, Automation, and Response"
+* **EDR:** "Endpoint Detection and Response"
+* **IAM / MFA:** "Identity and Access Management" / "Multi-Factor Authentication"
+* **ICMP / TCP / UDP:** "Internet Control Message Protocol" / "Transmission Control Protocol" / "User Datagram Protocol"
+* **RDP / SSH / VPN / DC / OS:** "Remote Desktop Protocol" / "Secure Shell" / "Virtual Private Network" / "Domain Controller" / "Operating System"
+* **ROC-AUC / PR-AUC / GNN:** "Receiver Operating Characteristic — Area Under the Curve" / "Precision-Recall Area Under the Curve" / "Graph Neural Network"
+* **PII / RFC-1918 / RFC-5737:** "Personally Identifiable Information" / "Private IPv4 Address Space" / "TEST-NET Documentation IPv4 Space"
+* **ZSTD / UTC / PK / FK / SHA-256:** "Zstandard Compression" / "Coordinated Universal Time" / "Primary Key" / "Foreign Key" / "Secure Hash Algorithm 256-bit"
+
 ## 4. Author, Custom B2B Orders & Contact
 
 * **Author / Creator:** Mohammad Taisir
